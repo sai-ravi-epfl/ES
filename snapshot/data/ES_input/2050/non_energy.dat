@@ -1,0 +1,297 @@
+let layers_in_out['AL_MAKING_HR','ELECTRICITY_HV'] := -0.125 ; # GWh
+let layers_in_out['AL_MAKING_HR','HEAT_HIGH_T'] := -1.00277777777778 ; # GWh
+let layers_in_out['AL_MAKING_HR','ALUMINUM'] := 1 ; # kt
+let layers_in_out['AL_MAKING_HR','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['AL_MAKING_HR'] := 10 ; # kt
+let c_inv['AL_MAKING_HR'] := 0 ; # MCHF/kt
+let c_maint['AL_MAKING_HR'] := 0 ; # 
+let gwp_constr['AL_MAKING_HR'] := 0 ; # 
+let lifetime['AL_MAKING_HR'] := 25 ; # 
+let c_p['AL_MAKING_HR'] := 0.85 ; # 
+let trl['AL_MAKING_HR'] := 9 ; # 
+
+
+let layers_in_out['AL_MAKING','ELECTRICITY_HV'] := -0.125 ; # GWh
+let layers_in_out['AL_MAKING','HEAT_HIGH_T'] := -1.05555555555556 ; # GWh
+let layers_in_out['AL_MAKING','ALUMINUM'] := 1 ; # kt
+let layers_in_out['AL_MAKING','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['AL_MAKING'] := 10 ; # kt
+let c_inv['AL_MAKING'] := 0 ; # MCHF/kt
+let c_maint['AL_MAKING'] := 0 ; # 
+let gwp_constr['AL_MAKING'] := 0 ; # 
+let lifetime['AL_MAKING'] := 25 ; # 
+let c_p['AL_MAKING'] := 0.85 ; # 
+let trl['AL_MAKING'] := 9 ; # 
+
+
+let layers_in_out['PAPER_MAKING_HP','ELECTRICITY_HV'] := -0.789444444444444 ; # GWh
+let layers_in_out['PAPER_MAKING_HP','HEAT_HIGH_T'] := -0.383055555555556 ; # GWh
+let layers_in_out['PAPER_MAKING_HP','PAPER'] := 1 ; # kt
+let layers_in_out['PAPER_MAKING_HP','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['PAPER_MAKING_HP'] := 0 ; # 
+let c_inv['PAPER_MAKING_HP'] := 7.25e-05 ; # MCHF/kt
+let c_maint['PAPER_MAKING_HP'] := 3.62275e-06 ; # 
+let gwp_constr['PAPER_MAKING_HP'] := 0 ; # 
+let lifetime['PAPER_MAKING_HP'] := 25 ; # 
+let c_p['PAPER_MAKING_HP'] := 0.85 ; # 
+let trl['PAPER_MAKING_HP'] := 9 ; # 
+
+
+let layers_in_out['PAPER_MAKING_HR','ELECTRICITY_EHV'] := -0.65 ; # GWh
+let layers_in_out['PAPER_MAKING_HR','HEAT_HIGH_T'] := -1.10388888888889 ; # GWh
+let layers_in_out['PAPER_MAKING_HR','PAPER'] := 1 ; # kt
+let layers_in_out['PAPER_MAKING_HR','HEAT_WASTE'] := 0.05 ; # GWh
+let ref_size['PAPER_MAKING_HR'] := 0 ; # 
+let c_inv['PAPER_MAKING_HR'] := 9.9e-06 ; # MCHF/kt
+let c_maint['PAPER_MAKING_HR'] := 4.92632e-07 ; # MCHF/kt
+let gwp_constr['PAPER_MAKING_HR'] := 0 ; # 
+let lifetime['PAPER_MAKING_HR'] := 25 ; # 
+let c_p['PAPER_MAKING_HR'] := 0.85 ; # 
+let trl['PAPER_MAKING_HR'] := 9 ; # 
+
+
+let layers_in_out['PAPER_MAKING','ELECTRICITY_EHV'] := -0.65 ; # GWh
+let layers_in_out['PAPER_MAKING','HEAT_HIGH_T'] := -2.22222222222222 ; # GWh
+let layers_in_out['PAPER_MAKING','PAPER'] := 1 ; # kt
+let layers_in_out['PAPER_MAKING','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['PAPER_MAKING'] := 0 ; # 
+let c_inv['PAPER_MAKING'] := 0 ; # MCHF/GW
+let c_maint['PAPER_MAKING'] := 0 ; # 
+let gwp_constr['PAPER_MAKING'] := 0 ; # 
+let lifetime['PAPER_MAKING'] := 25 ; # 
+let c_p['PAPER_MAKING'] := 0.85 ; # 
+let trl['PAPER_MAKING'] := 9 ; # 
+
+
+
+let layers_in_out['STEEL_MAKING_HP','ELECTRICITY_MV'] := -0.608611111111111 ; # GWh
+let layers_in_out['STEEL_MAKING_HP','HEAT_HIGH_T'] := -0.659722222222222 ; # GWh
+let layers_in_out['STEEL_MAKING_HP','STEEL'] := 1 ; # kt
+let layers_in_out['STEEL_MAKING_HP','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['STEEL_MAKING_HP'] := 10 ; # kt
+let c_inv['STEEL_MAKING_HP'] := 0 ; # MCHF/GW
+let c_maint['STEEL_MAKING_HP'] := 0 ; # 
+let gwp_constr['STEEL_MAKING_HP'] := 0 ; # 
+let lifetime['STEEL_MAKING_HP'] := 25 ; # 
+let c_p['STEEL_MAKING_HP'] := 0.85 ; # 
+let trl['STEEL_MAKING_HP'] := 9 ; # 
+
+
+let layers_in_out['STEEL_MAKING_HR','ELECTRICITY_HV'] := -0.716111111111111 ; # GWh
+let layers_in_out['STEEL_MAKING_HR','HEAT_HIGH_T'] := -0.659722222222222 ; # GWh
+let layers_in_out['STEEL_MAKING_HR','STEEL'] := 1 ; # kt
+let layers_in_out['STEEL_MAKING_HR','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['STEEL_MAKING_HR'] := 10 ; # kt
+let c_inv['STEEL_MAKING_HR'] := 0 ; # MCHF/GW
+let c_maint['STEEL_MAKING_HR'] := 0 ; # 
+let gwp_constr['STEEL_MAKING_HR'] := 0 ; # 
+let lifetime['STEEL_MAKING_HR'] := 25 ; # 
+let c_p['STEEL_MAKING_HR'] := 0.85 ; # 
+let trl['STEEL_MAKING_HR'] := 9 ; # 
+
+
+let layers_in_out['STEEL_MAKING','ELECTRICITY_EHV'] := -0.716111111111111 ; # GWh
+let layers_in_out['STEEL_MAKING','HEAT_HIGH_T'] := -0.725 ; # GWh
+let layers_in_out['STEEL_MAKING','STEEL'] := 1 ; # kt
+let layers_in_out['STEEL_MAKING','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['STEEL_MAKING'] := 10 ; # kt
+let c_inv['STEEL_MAKING'] := 0 ; # MCHF/GW
+let c_maint['STEEL_MAKING'] := 0 ; # 
+let gwp_constr['STEEL_MAKING'] := 0 ; # 
+let lifetime['STEEL_MAKING'] := 25 ; # 
+let c_p['STEEL_MAKING'] := 0.85 ; # 
+let trl['STEEL_MAKING'] := 9 ; # 
+
+let layers_in_out['STYRENE_POLYMERIZATION','PS'] := 1 ; # -
+let layers_in_out['STYRENE_POLYMERIZATION','CO2_A'] := 0.00317214 ; # -
+let layers_in_out['STYRENE_POLYMERIZATION','STYRENE'] := -1.0504 ; # -
+let ref_size['STYRENE_POLYMERIZATION'] := 0.001 ; # GW
+let c_inv['STYRENE_POLYMERIZATION'] := 1174 ; # MCHF/GW
+let c_maint['STYRENE_POLYMERIZATION'] := 58.7 ; # MCHF/GW
+let gwp_constr['STYRENE_POLYMERIZATION'] := 0 ; # 
+let lifetime['STYRENE_POLYMERIZATION'] := 20 ; # 
+let c_p['STYRENE_POLYMERIZATION'] := 0.86 ; # 
+let trl['STYRENE_POLYMERIZATION'] := 9 ; # 
+
+
+let layers_in_out['SMART_PROCESS','ETHYLBENZENE'] := -2 ; # NA
+let layers_in_out['SMART_PROCESS','STYRENE'] := 1 ; # NA
+let layers_in_out['SMART_PROCESS','CO2_A'] := 0.295705 ; # NA
+let ref_size['SMART_PROCESS'] := 0.001 ; # NA
+let c_inv['SMART_PROCESS'] := 333.152002 ; # NA
+let c_maint['SMART_PROCESS'] := 16.6576 ; # NA
+let gwp_constr['SMART_PROCESS'] := 0 ; # NA
+let lifetime['SMART_PROCESS'] := 25 ; # NA
+let c_p['SMART_PROCESS'] := 0.86 ; # NA
+let trl['SMART_PROCESS'] := 9 ; # NA
+let fmin_perc['SMART_PROCESS'] := 0 ; # 
+let fmax_perc['SMART_PROCESS'] := 1 ; # 
+let f_min['SMART_PROCESS'] := 0 ; # 
+let f_max['SMART_PROCESS'] := 10 ; # 
+
+
+
+let layers_in_out['PVC_FORMATION','PVC'] := 1 ; # GWh
+let layers_in_out['PVC_FORMATION','ETHYLENE'] := -1.510653689 ; # GWh
+let ref_size['PVC_FORMATION'] := 0.001 ; # 
+let c_inv['PVC_FORMATION'] := 73 ; # 
+let c_maint['PVC_FORMATION'] := 0.062 ; # 
+let gwp_constr['PVC_FORMATION'] := 0 ; # 
+let lifetime['PVC_FORMATION'] := 25 ; # 
+let c_p['PVC_FORMATION'] := 0.86 ; # 
+let trl['PVC_FORMATION'] := 9 ; # 
+
+let layers_in_out['POLYPROPYLENE_PP','PP'] := 1 ; # NA
+let layers_in_out['POLYPROPYLENE_PP','PROPYLENE'] := -1.191243 ; # NA
+let ref_size['POLYPROPYLENE_PP'] := 0.001 ; # NA
+let c_inv['POLYPROPYLENE_PP'] := 73 ; # NA
+let c_maint['POLYPROPYLENE_PP'] := 0.062 ; # NA
+let gwp_constr['POLYPROPYLENE_PP'] := 0 ; # NA
+let lifetime['POLYPROPYLENE_PP'] := 25 ; # NA
+let c_p['POLYPROPYLENE_PP'] := 0.86 ; # NA
+let trl['POLYPROPYLENE_PP'] := 9 ; # NA
+
+
+
+let layers_in_out['PET_FORMATION','PET'] := 1 ; # NA
+let layers_in_out['PET_FORMATION','ETHYLENE'] := -1.423856 ; # NA
+let ref_size['PET_FORMATION'] := 0.001 ; # NA
+let c_inv['PET_FORMATION'] := 73 ; # NA
+let c_maint['PET_FORMATION'] := 0.062 ; # NA
+let gwp_constr['PET_FORMATION'] := 0 ; # NA
+let lifetime['PET_FORMATION'] := 25 ; # NA
+let c_p['PET_FORMATION'] := 0.86 ; # NA
+let trl['PET_FORMATION'] := 9 ; # NA
+
+
+let layers_in_out['FOOD_PROD_HP','ELECTRICITY_MV'] := -0.435277777777778 ; # GWh
+let layers_in_out['FOOD_PROD_HP','HEAT_HIGH_T'] := -0.0447222222222222 ; # GWh
+let layers_in_out['FOOD_PROD_HP','FOOD'] := 1 ; # kt
+let layers_in_out['FOOD_PROD_HP','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['FOOD_PROD_HP'] := 0 ; # 
+let c_inv['FOOD_PROD_HP'] := 6.3e-05 ; # MCHF/kt
+let c_maint['FOOD_PROD_HP'] := 3.12617e-06 ; # MCHF/kt
+let gwp_constr['FOOD_PROD_HP'] := 0 ; # 
+let lifetime['FOOD_PROD_HP'] := 25 ; # 
+let c_p['FOOD_PROD_HP'] := 0.85 ; # 
+let trl['FOOD_PROD_HP'] := 9 ; # 
+
+
+let layers_in_out['FOOD_PROD_HR','ELECTRICITY_MV'] := -0.353888888888889 ; # GWh
+let layers_in_out['FOOD_PROD_HR','HEAT_HIGH_T'] := -0.345277777777778 ; # GWh
+let layers_in_out['FOOD_PROD_HR','FOOD'] := 1 ; # kt
+let layers_in_out['FOOD_PROD_HR','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['FOOD_PROD_HR'] := 0 ; # 
+let c_inv['FOOD_PROD_HR'] := 1.6e-05 ; # MCHF/kt
+let c_maint['FOOD_PROD_HR'] := 8.24771e-07 ; # MCHF/kt
+let gwp_constr['FOOD_PROD_HR'] := 0 ; # 
+let lifetime['FOOD_PROD_HR'] := 25 ; # 
+let c_p['FOOD_PROD_HR'] := 0.85 ; # 
+let trl['FOOD_PROD_HR'] := 9 ; # 
+
+
+let layers_in_out['FOOD_PROD','ELECTRICITY_MV'] := -0.358055555555556 ; # GWh
+let layers_in_out['FOOD_PROD','HEAT_HIGH_T'] := -0.441111111111111 ; # GWh
+let layers_in_out['FOOD_PROD','FOOD'] := 1 ; # kt
+let layers_in_out['FOOD_PROD','HEAT_WASTE'] := 0 ; # GWh
+let ref_size['FOOD_PROD'] := 0 ; # 
+let c_inv['FOOD_PROD'] := 0 ; # MCHF/kt
+let c_maint['FOOD_PROD'] := 0 ; # MCHF/kt
+let gwp_constr['FOOD_PROD'] := 0 ; # 
+let lifetime['FOOD_PROD'] := 25 ; # 
+let c_p['FOOD_PROD'] := 0.85 ; # 
+let trl['FOOD_PROD'] := 9 ; # 
+
+
+let layers_in_out['ETHYLENE_POLYMERIZATION','ETHYLENE'] := -1.0309 ; # Gwh
+let layers_in_out['ETHYLENE_POLYMERIZATION','PE'] := 1 ; # GWh
+let layers_in_out['ETHYLENE_POLYMERIZATION','CO2_C'] := -0.01145 ; # kt
+let ref_size['ETHYLENE_POLYMERIZATION'] := 0.001 ; # 
+let c_inv['ETHYLENE_POLYMERIZATION'] := 769 ; # MCHF/GW
+let c_maint['ETHYLENE_POLYMERIZATION'] := 38.45 ; # MCHF/GW
+let gwp_constr['ETHYLENE_POLYMERIZATION'] := 0 ; # 
+let lifetime['ETHYLENE_POLYMERIZATION'] := 25 ; # 
+let c_p['ETHYLENE_POLYMERIZATION'] := 0.86 ; # 
+let trl['ETHYLENE_POLYMERIZATION'] := 9 ; # 
+
+
+
+
+let layers_in_out['ETHANE_OXIDATION','ACETIC_ACID'] := 1 ; # GWh
+let layers_in_out['ETHANE_OXIDATION','ETHYLENE'] := -2.1459 ; # GWh
+let layers_in_out['ETHANE_OXIDATION','CO2_A'] := 0.151566 ; # kt
+let ref_size['ETHANE_OXIDATION'] := 0.0046 ; # GW
+let c_inv['ETHANE_OXIDATION'] := 1521.5 ; # MCHF/GW
+let c_maint['ETHANE_OXIDATION'] := 76.07 ; # MCHF/GW
+let gwp_constr['ETHANE_OXIDATION'] := 0 ; # 
+let lifetime['ETHANE_OXIDATION'] := 25 ; # 
+let c_p['ETHANE_OXIDATION'] := 0.86 ; # 
+let trl['ETHANE_OXIDATION'] := 9 ; # 
+let fmin_perc['ETHANE_OXIDATION'] := 0 ; # 
+let fmax_perc['ETHANE_OXIDATION'] := 1 ; # 
+let f_min['ETHANE_OXIDATION'] := 0 ; # 
+let f_max['ETHANE_OXIDATION'] := 10 ; # 
+
+
+let layers_in_out['ETHANE_TO_ETHYLENE','ETHYLENE'] := 1 ; # GWh
+let layers_in_out['ETHANE_TO_ETHYLENE','CO2_A'] := 0.090038648 ; # kt
+let layers_in_out['ETHANE_TO_ETHYLENE','ETHANE'] := -1.492537313 ; # GWh
+let ref_size['ETHANE_TO_ETHYLENE'] := 0.001 ; # GW
+let c_inv['ETHANE_TO_ETHYLENE'] := 1710 ; # MCHF/GW
+let c_maint['ETHANE_TO_ETHYLENE'] := 85.5 ; # MCHF/GW
+let gwp_constr['ETHANE_TO_ETHYLENE'] := 0 ; # 
+let lifetime['ETHANE_TO_ETHYLENE'] := 25 ; # 
+let c_p['ETHANE_TO_ETHYLENE'] := 0.86 ; # 
+let trl['ETHANE_TO_ETHYLENE'] := 9 ; # 
+
+
+
+let layers_in_out['ETHANE_CRACKING','ETHANE'] := -1.5772871 ; # GWh
+let layers_in_out['ETHANE_CRACKING','ETHYLENE'] := 1 ; # GWh
+let layers_in_out['ETHANE_CRACKING','PROPYLENE'] := 0.223975 ; # GWh
+let layers_in_out['ETHANE_CRACKING','CO2_A'] := 0.053433 ; # kt
+let ref_size['ETHANE_CRACKING'] := 0.001 ; # 
+let c_inv['ETHANE_CRACKING'] := 1066 ; # MCFH/GW
+let c_maint['ETHANE_CRACKING'] := 53.3 ; # MCHF/GW
+let gwp_constr['ETHANE_CRACKING'] := 0 ; # 
+let lifetime['ETHANE_CRACKING'] := 25 ; # 
+let c_p['ETHANE_CRACKING'] := 0.86 ; # 
+let trl['ETHANE_CRACKING'] := 9 ; # 
+let fmin_perc['ETHANE_CRACKING'] := 0 ; # 
+let fmax_perc['ETHANE_CRACKING'] := 1 ; # 
+let f_min['ETHANE_CRACKING'] := 0 ; # 
+let f_max['ETHANE_CRACKING'] := 10 ; # 
+
+
+let layers_in_out['CUMENE_PROCESS','PHENOL'] := 0.921 ; # NA
+let layers_in_out['CUMENE_PROCESS','ACETIC_ACID'] := 0.014 ; # NA
+let layers_in_out['CUMENE_PROCESS','ACETONE'] := 1 ; # NA
+let layers_in_out['CUMENE_PROCESS','BENZENE'] := -3 ; # NA
+let layers_in_out['CUMENE_PROCESS','PROPYLENE'] := -0.95 ; # NA
+let layers_in_out['CUMENE_PROCESS','CO2_A'] := 0.853313 ; # NA
+let ref_size['CUMENE_PROCESS'] := 0.001 ; # NA
+let c_inv['CUMENE_PROCESS'] := 733 ; # NA
+let c_maint['CUMENE_PROCESS'] := 0.0042 ; # NA
+let gwp_constr['CUMENE_PROCESS'] := 0 ; # NA
+let lifetime['CUMENE_PROCESS'] := 25 ; # NA
+let c_p['CUMENE_PROCESS'] := 0.86 ; # NA
+let trl['CUMENE_PROCESS'] := 9 ; # NA
+let fmin_perc['CUMENE_PROCESS'] := 0 ; # 
+let fmax_perc['CUMENE_PROCESS'] := 1 ; # 
+let f_min['CUMENE_PROCESS'] := 0 ; # 
+let f_max['CUMENE_PROCESS'] := 10 ; # 
+
+let layers_in_out['METATHESIS_PROPYLENE','PROPYLENE'] := -3.2258 ; # Gwh
+let layers_in_out['METATHESIS_PROPYLENE','ETHYLENE'] := 1 ; # GWh
+let layers_in_out['METATHESIS_PROPYLENE','CO2_A'] := 0.55717 ; # kt
+let ref_size['METATHESIS_PROPYLENE'] := 0.001 ; # 
+let c_inv['METATHESIS_PROPYLENE'] := 523 ; # 
+let c_maint['METATHESIS_PROPYLENE'] := 26.2 ; # MCHF/GW
+let gwp_constr['METATHESIS_PROPYLENE'] := 0 ; # MCHF/GW
+let lifetime['METATHESIS_PROPYLENE'] := 25 ; # 
+let c_p['METATHESIS_PROPYLENE'] := 0.86 ; # 
+let trl['METATHESIS_PROPYLENE'] := 6 ; # 
+let fmin_perc['METATHESIS_PROPYLENE'] := 0 ; # 
+let fmax_perc['METATHESIS_PROPYLENE'] := 1 ; # 
+let f_min['METATHESIS_PROPYLENE'] := 0 ; # 
+let f_max['METATHESIS_PROPYLENE'] := 10 ; # 

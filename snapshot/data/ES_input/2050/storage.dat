@@ -1,0 +1,247 @@
+let layers_in_out['H2_STO','H2_EHP'] := -1 ; # -
+let layers_in_out['H2_STO','H2_S'] := 1 ; # -
+let ref_size['H2_STO'] := 0.001 ; # GW
+let c_inv['H2_STO'] := 0.03996 ; # MCHF/GWh
+let c_maint['H2_STO'] := 0.00072 ; # MCHF/GWh
+let gwp_constr['H2_STO'] := 0 ; # 
+let lifetime['H2_STO'] := 25 ; # y
+let c_p['H2_STO'] := 1 ; # -
+let trl['H2_STO'] := 3 ; # 
+let fmin_perc['H2_STO'] := 0 ; # 
+let fmax_perc['H2_STO'] := 1 ; # 
+let f_min['H2_STO'] := 0 ; # 
+let f_max['H2_STO'] := 1000000 ; # 
+
+# Danish Energy Agency (2022). Technology Data – Energy Storage. ISBN: 978-87-7844-655-9.
+let ref_size['fake_sto'] := 1;              # [GWh]
+let c_inv['fake_sto'] := 100; #200;               # [MCHF/GWh]
+let c_maint['fake_sto'] := 0.5; #2;               # [MCHF/GWh/year]
+let gwp_constr['fake_sto'] := 1; #0;           # [ktCO2-eq/GWh] – make realistic
+let lifetime['fake_sto'] := 25;             # [years]
+let c_p['fake_sto'] := 1;                   # Available year-round
+let trl['fake_sto'] := 9;                   # Adjust if you do TRL filtering
+let f_min['fake_sto'] := 0;
+let f_max['fake_sto'] := 200000;
+let fmin_perc['fake_sto'] := 0;
+let fmax_perc['fake_sto'] := 1;
+# Link to high-T heat layer
+let storage_eff_in['fake_sto','fake'] := 0.95;
+let storage_eff_out['fake_sto','fake'] := 0.95;
+
+
+let layers_in_out['NG_STO','NG_EHP'] := -1 ; # -
+let layers_in_out['NG_STO','NG_S'] := 1 ; # -
+let ref_size['NG_STO'] := 290 ; # GWh
+let c_inv['NG_STO'] := 0.0179 ; # MCHF/GWh
+let c_maint['NG_STO'] := 2e-04 ; # 
+let gwp_constr['NG_STO'] := 0 ; # 
+let lifetime['NG_STO'] := 25 ; # y
+let c_p['NG_STO'] := 1 ; # 
+let trl['NG_STO'] := 5 ; # -
+let fmin_perc['NG_STO'] := 0 ; # 
+let fmax_perc['NG_STO'] := 1 ; # 
+let f_min['NG_STO'] := 0 ; # 
+let f_max['NG_STO'] := 1000000 ; # 
+
+
+let layers_in_out['STO_CO2','CO2_CS'] := -1 ; # NA
+let layers_in_out['STO_CO2','CO2_C'] := 1 ; # NA
+let ref_size['STO_CO2'] := 0.001 ; # NA
+let c_inv['STO_CO2'] := 0 ; # NA
+let c_maint['STO_CO2'] := 0 ; # NA
+let gwp_constr['STO_CO2'] := 0 ; # NA
+let lifetime['STO_CO2'] := 25 ; # NA
+let c_p['STO_CO2'] := 1 ; # NA
+let trl['STO_CO2'] := 5 ; # NA
+let fmin_perc['STO_CO2'] := 0 ; # 
+let fmax_perc['STO_CO2'] := 1 ; # 
+let f_min['STO_CO2'] := 0 ; # 
+let f_max['STO_CO2'] := 1000000 ; # 
+
+let layers_in_out['STO_H2','H2_EHP'] := 1 ; # NA
+let layers_in_out['STO_H2','H2_S'] := -1 ; # NA
+let ref_size['STO_H2'] := 0.001 ; # NA
+let c_inv['STO_H2'] := 1e-06 ; # NA
+let c_maint['STO_H2'] := 0 ; # NA
+let gwp_constr['STO_H2'] := 0 ; # NA
+let lifetime['STO_H2'] := 25 ; # NA
+let c_p['STO_H2'] := 1 ; # NA
+let trl['STO_H2'] := 3 ; # NA
+let fmin_perc['STO_H2'] := 0 ; # 
+let fmax_perc['STO_H2'] := 1 ; # 
+let f_min['STO_H2'] := 0 ; # 
+let f_max['STO_H2'] := 1000000 ; # 
+
+let layers_in_out['STO_NG','NG_EHP'] := 1 ; # NA
+let layers_in_out['STO_NG','NG_S'] := -1 ; # NA
+let ref_size['STO_NG'] := 0.001 ; # NA
+let c_inv['STO_NG'] := 1e-06 ; # NA
+let c_maint['STO_NG'] := 0 ; # NA
+let gwp_constr['STO_NG'] := 0 ; # NA
+let lifetime['STO_NG'] := 25 ; # NA
+let c_p['STO_NG'] := 1 ; # NA
+let trl['STO_NG'] := 3 ; # NA
+let fmin_perc['STO_NG'] := 0 ; # 
+let fmax_perc['STO_NG'] := 1 ; # 
+let f_min['STO_NG'] := 0 ; # 
+let f_max['STO_NG'] := 1000000 ; # 
+
+
+
+let ref_size['HYDRO_STORAGE'] := 0.001 ; # GW
+let c_inv['HYDRO_STORAGE'] := 0.01 ; # 
+let c_maint['HYDRO_STORAGE'] := 0 ; # 
+let gwp_constr['HYDRO_STORAGE'] := 0 ; # 
+let lifetime['HYDRO_STORAGE'] := 30 ; # 
+let c_p['HYDRO_STORAGE'] := 1 ; # 
+let trl['HYDRO_STORAGE'] := 9 ; # 
+let fmin_perc['HYDRO_STORAGE'] := 0 ; # 
+let fmax_perc['HYDRO_STORAGE'] := 1 ; # 
+let f_min['HYDRO_STORAGE'] := 6500 ; # 
+let f_max['HYDRO_STORAGE'] := 8900 ; # 
+let storage_eff_in['HYDRO_STORAGE','ELECTRICITY_HV'] := 1 ; # 
+let storage_eff_out['HYDRO_STORAGE','ELECTRICITY_HV'] := 1 ; # 
+
+let ref_size['DHN_TH_STORAGE'] := 0.001 ; # GW
+let c_inv['DHN_TH_STORAGE'] := 10 ; # 
+let c_maint['DHN_TH_STORAGE'] := 0 ; # 
+let gwp_constr['DHN_TH_STORAGE'] := 0 ; # 
+let lifetime['DHN_TH_STORAGE'] := 30 ; # 
+let c_p['DHN_TH_STORAGE'] := 1 ; # 
+let trl['DHN_TH_STORAGE'] := 9 ; # 
+let fmin_perc['DHN_TH_STORAGE'] := 0 ; # 
+let fmax_perc['DHN_TH_STORAGE'] := 1 ; # 
+let f_min['DHN_TH_STORAGE'] := 0 ; # 
+let f_max['DHN_TH_STORAGE'] := 20000 ; # 
+let storage_eff_in['DHN_TH_STORAGE','HEAT_LOW_T_DHN'] := 1 ; # 
+let storage_eff_out['DHN_TH_STORAGE','HEAT_LOW_T_DHN'] := 1 ; # 
+
+let ref_size['DEC_TH_STORAGE'] := 0.001 ; # GW
+let c_inv['DEC_TH_STORAGE'] := 10 ; # 
+let c_maint['DEC_TH_STORAGE'] := 0 ; # 
+let gwp_constr['DEC_TH_STORAGE'] := 0 ; # 
+let lifetime['DEC_TH_STORAGE'] := 30 ; # 
+let c_p['DEC_TH_STORAGE'] := 1 ; # 
+let trl['DEC_TH_STORAGE'] := 9 ; # 
+let fmin_perc['DEC_TH_STORAGE'] := 0 ; # 
+let fmax_perc['DEC_TH_STORAGE'] := 1 ; # 
+let f_min['DEC_TH_STORAGE'] := 0 ; # 
+let f_max['DEC_TH_STORAGE'] := 20000 ; # 
+let storage_eff_in['DEC_TH_STORAGE','HEAT_LOW_T_DECEN'] := 1 ; # 
+let storage_eff_out['DEC_TH_STORAGE','HEAT_LOW_T_DECEN'] := 1 ; # 
+
+# Danish Energy Agency (2022). Technology Data – Energy Storage. ISBN: 978-87-7844-655-9.
+let ref_size['SEASONAL_TES_HT'] := 1;              # [GWh]
+let c_inv['SEASONAL_TES_HT'] := 1; #200;               # [MCHF/GWh]
+let c_maint['SEASONAL_TES_HT'] := 0; #2;               # [MCHF/GWh/year]
+let gwp_constr['SEASONAL_TES_HT'] := 1; #0;           # [ktCO2-eq/GWh] – make realistic
+let lifetime['SEASONAL_TES_HT'] := 25;             # [years]
+let c_p['SEASONAL_TES_HT'] := 1;                   # Available year-round
+let trl['SEASONAL_TES_HT'] := 9;                   # Adjust if you do TRL filtering
+let f_min['SEASONAL_TES_HT'] := 0;
+let f_max['SEASONAL_TES_HT'] := 20000;
+let fmin_perc['SEASONAL_TES_HT'] := 0;
+let fmax_perc['SEASONAL_TES_HT'] := 1;
+# Link to high-T heat layer
+let storage_eff_in['SEASONAL_TES_HT','HEAT_HIGH_T'] := 1;
+let storage_eff_out['SEASONAL_TES_HT','HEAT_HIGH_T'] := 1;
+
+
+
+# elec storage
+let avail['ELEC_S'] := 0 ; # 
+let carbon_content['ELEC_S'] := 0 ; # 
+let layers_in_out['ELEC_S','ELEC_S'] := 1 ; # 
+
+let avail['GASOLINE_S'] := 0 ; # 
+let carbon_content['GASOLINE_S'] := 0 ; # 
+let layers_in_out['GASOLINE_S','GASOLINE_S'] := 1 ; # 
+
+let avail['DIESEL_S'] := 0 ; # 
+let carbon_content['DIESEL_S'] := 0 ; # 
+let layers_in_out['DIESEL_S','DIESEL_S'] := 1 ; # 
+
+
+let fmin_perc['ELEC_STO'] := 0 ; # 
+let fmax_perc['ELEC_STO'] := 1 ; # 
+let f_min['ELEC_STO'] := 0 ; # 
+let f_max['ELEC_STO'] := 10000000 ; # 
+let layers_in_out['ELEC_STO','ELECTRICITY_LV'] := -1 ; # -
+let layers_in_out['ELEC_STO','ELEC_S'] := 1 ; # -
+let ref_size['ELEC_STO'] := 0.001 ; # GW
+let c_inv['ELEC_STO'] := 0 ; # MCHF/GWh
+let c_maint['ELEC_STO'] := 0 ; # MCHF/GWh
+let gwp_constr['ELEC_STO'] := 0 ; # 
+let lifetime['ELEC_STO'] := 30 ; # y
+let c_p['ELEC_STO'] := 1 ; # -
+let trl['ELEC_STO'] := 9 ; # 
+
+let fmin_perc['STO_ELEC'] := 0 ; # 
+let fmax_perc['STO_ELEC'] := 1 ; # 
+let f_min['STO_ELEC'] := 0 ; # 
+let f_max['STO_ELEC'] := 10000000 ; # 
+let layers_in_out['STO_ELEC','ELECTRICITY_LV'] := 1 ; # -
+let layers_in_out['STO_ELEC','ELEC_S'] := -1 ; # -
+let ref_size['STO_ELEC'] := 0.001 ; # GW
+let c_inv['STO_ELEC'] := 0 ; # MCHF/GWh
+let c_maint['STO_ELEC'] := 0 ; # MCHF/GWh
+let gwp_constr['STO_ELEC'] := 0 ; # 
+let lifetime['STO_ELEC'] := 30 ; # y
+let c_p['STO_ELEC'] := 1 ; # -
+let trl['STO_ELEC'] := 9 ; # 
+
+let fmin_perc['GASO_STO'] := 0 ; # 
+let fmax_perc['GASO_STO'] := 1 ; # 
+let f_min['GASO_STO'] := 0 ; # 
+let f_max['GASO_STO'] := 10000000 ; # 
+let layers_in_out['GASO_STO','GASOLINE'] := -1 ; # -
+let layers_in_out['GASO_STO','GASOLINE_S'] := 1 ; # -
+let ref_size['GASO_STO'] := 0.001 ; # GW
+let c_inv['GASO_STO'] := 0.0309 ; # MCHF/GWh
+let c_maint['GASO_STO'] := 0 ; # MCHF/GWh
+let gwp_constr['GASO_STO'] := 0 ; # 
+let lifetime['GASO_STO'] := 30 ; # y
+let c_p['GASO_STO'] := 1 ; # -
+let trl['GASO_STO'] := 9 ; # 
+
+let fmin_perc['STO_GASO'] := 0 ; # 
+let fmax_perc['STO_GASO'] := 1 ; # 
+let f_min['STO_GASO'] := 0 ; # 
+let f_max['STO_GASO'] := 10000000 ; # 
+let layers_in_out['STO_GASO','GASOLINE'] := 1 ; # -
+let layers_in_out['STO_GASO','GASOLINE_S'] := -1 ; # -
+let ref_size['STO_GASO'] := 0.001 ; # GW
+let c_inv['STO_GASO'] := 0 ; # MCHF/GWh
+let c_maint['STO_GASO'] := 0 ; # MCHF/GWh
+let gwp_constr['STO_GASO'] := 0 ; # 
+let lifetime['STO_GASO'] := 30 ; # y
+let c_p['STO_GASO'] := 1 ; # -
+let trl['STO_GASO'] := 9 ; # 
+
+let fmin_perc['DIE_STO'] := 0 ; # 
+let fmax_perc['DIE_STO'] := 1 ; # 
+let f_min['DIE_STO'] := 0 ; # 
+let f_max['DIE_STO'] := 10000000 ; # 
+let layers_in_out['DIE_STO','DIESEL'] := -1 ; # -
+let layers_in_out['DIE_STO','DIESEL_S'] := 1 ; # -
+let ref_size['DIE_STO'] := 1.5 ; # GWh
+let c_inv['DIE_STO'] := 0.0274 ; # MCHF/GWh
+let c_maint['DIE_STO'] := 0 ; # MCHF/GWh
+let gwp_constr['DIE_STO'] := 0 ; # 
+let lifetime['DIE_STO'] := 30 ; # y
+let c_p['DIE_STO'] := 1 ; # -
+let trl['DIE_STO'] := 9 ; # 
+
+let fmin_perc['STO_DIE'] := 0 ; # 
+let fmax_perc['STO_DIE'] := 1 ; # 
+let f_min['STO_DIE'] := 0 ; # 
+let f_max['STO_DIE'] := 10000000 ; # 
+let layers_in_out['STO_DIE','DIESEL'] := 1 ; # -
+let layers_in_out['STO_DIE','DIESEL_S'] := -1 ; # -
+let ref_size['STO_DIE'] := 0.001 ; # GW
+let c_inv['STO_DIE'] := 0 ; # MCHF/GWh
+let c_maint['STO_DIE'] := 0 ; # MCHF/GWh
+let gwp_constr['STO_DIE'] := 0 ; # 
+let lifetime['STO_DIE'] := 30 ; # y
+let c_p['STO_DIE'] := 1 ; # -
+let trl['STO_DIE'] := 9 ; # 

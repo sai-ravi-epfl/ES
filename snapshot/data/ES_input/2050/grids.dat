@@ -1,0 +1,302 @@
+
+# NGas grid
+
+let layers_in_out['NG_EXP_EH_COGEN','NG_EHP'] := -1 ; # NA
+let layers_in_out['NG_EXP_EH_COGEN','NG_HP'] := 1 ; # NA
+let layers_in_out['NG_EXP_EH_COGEN','ELECTRICITY_MV'] := 0.004858 ; # NA
+let layers_in_out['NG_EXP_EH_COGEN','HEAT_LOW_T_DECEN'] := -0.004858 ; # NA
+let ref_size['NG_EXP_EH_COGEN'] := 0.113 ; # NA
+let c_inv['NG_EXP_EH_COGEN'] := 8.79 ; # NA
+let c_maint['NG_EXP_EH_COGEN'] := 1.099131 ; # NA
+let gwp_constr['NG_EXP_EH_COGEN'] := 0 ; # NA
+let lifetime['NG_EXP_EH_COGEN'] := 35 ; # NA
+let c_p['NG_EXP_EH_COGEN'] := 1 ; # NA
+let trl['NG_EXP_EH_COGEN'] := 9 ; # NA
+
+let layers_in_out['NG_EXP_HM_COGEN','NG_HP'] := -1 ; # NA
+let layers_in_out['NG_EXP_HM_COGEN','NG_MP'] := 1 ; # NA
+let layers_in_out['NG_EXP_HM_COGEN','ELECTRICITY_MV'] := 0.0044572 ; # NA
+let layers_in_out['NG_EXP_HM_COGEN','HEAT_LOW_T_DECEN'] := -0.0044572 ; # NA
+let ref_size['NG_EXP_HM_COGEN'] := 0.10096 ; # NA
+let c_inv['NG_EXP_HM_COGEN'] := 8.067536 ; # NA
+let c_maint['NG_EXP_HM_COGEN'] := 1.008442 ; # NA
+let gwp_constr['NG_EXP_HM_COGEN'] := 0 ; # NA
+let lifetime['NG_EXP_HM_COGEN'] := 35 ; # NA
+let c_p['NG_EXP_HM_COGEN'] := 1 ; # NA
+let trl['NG_EXP_HM_COGEN'] := 9 ; # NA
+
+let layers_in_out['NG_EXP_ML_COGEN','NG_MP'] := -1 ; # NA
+let layers_in_out['NG_EXP_ML_COGEN','NG_LP'] := 1 ; # NA
+let layers_in_out['NG_EXP_ML_COGEN','ELECTRICITY_MV'] := 0.0202881 ; # NA
+let layers_in_out['NG_EXP_ML_COGEN','HEAT_LOW_T_DECEN'] := -0.0202881 ; # NA
+let ref_size['NG_EXP_ML_COGEN'] := 0.007886396 ; # NA
+let c_inv['NG_EXP_ML_COGEN'] := 36.721461 ; # NA
+let c_maint['NG_EXP_ML_COGEN'] := 4.590183 ; # NA
+let gwp_constr['NG_EXP_ML_COGEN'] := 0 ; # NA
+let lifetime['NG_EXP_ML_COGEN'] := 35 ; # NA
+let c_p['NG_EXP_ML_COGEN'] := 1 ; # NA
+let trl['NG_EXP_ML_COGEN'] := 9 ; # NA
+
+let layers_in_out['NG_EXP_EH','NG_EHP'] := -1 ; # NA
+let layers_in_out['NG_EXP_EH','NG_HP'] := 1 ; # NA
+let layers_in_out['NG_EXP_EH','HEAT_LOW_T_DECEN'] := -0.0010919 ; # NA
+let ref_size['NG_EXP_EH'] := 0.041157713 ; # NA
+let c_inv['NG_EXP_EH'] := 0.0170077 ; # NA
+let c_maint['NG_EXP_EH'] := 0.0013606 ; # NA
+let gwp_constr['NG_EXP_EH'] := 0 ; # NA
+let lifetime['NG_EXP_EH'] := 35 ; # NA
+let c_p['NG_EXP_EH'] := 1 ; # NA
+let trl['NG_EXP_EH'] := 9 ; # NA
+
+let layers_in_out['NG_EXP_HM','NG_HP'] := -1 ; # NA
+let layers_in_out['NG_EXP_HM','NG_MP'] := 1 ; # NA
+let layers_in_out['NG_EXP_HM','HEAT_LOW_T_DECEN'] := -0.0004587 ; # NA
+let ref_size['NG_EXP_HM'] := 0.029444636 ; # NA
+let c_inv['NG_EXP_HM'] := 0.0203772 ; # NA
+let c_maint['NG_EXP_HM'] := 0.0016302 ; # NA
+let gwp_constr['NG_EXP_HM'] := 0 ; # NA
+let lifetime['NG_EXP_HM'] := 35 ; # NA
+let c_p['NG_EXP_HM'] := 1 ; # NA
+let trl['NG_EXP_HM'] := 9 ; # NA
+
+let layers_in_out['NG_EXP_ML','NG_MP'] := -1 ; # NA
+let layers_in_out['NG_EXP_ML','NG_LP'] := 1 ; # NA
+let layers_in_out['NG_EXP_ML','HEAT_LOW_T_DECEN'] := -0.0001111 ; # NA
+let ref_size['NG_EXP_ML'] := 0.003353611 ; # NA
+let c_inv['NG_EXP_ML'] := 0.1192744 ; # NA
+let c_maint['NG_EXP_ML'] := 0.0095420 ; # NA
+let gwp_constr['NG_EXP_ML'] := 0 ; # NA
+let lifetime['NG_EXP_ML'] := 35 ; # NA
+let c_p['NG_EXP_ML'] := 1 ; # NA
+let trl['NG_EXP_ML'] := 9 ; # NA
+
+let layers_in_out['NG_COMP_HE','NG_EHP'] := 1 ; # NA
+let layers_in_out['NG_COMP_HE','NG_HP'] := -1 ; # NA
+let layers_in_out['NG_COMP_HE','ELECTRICITY_MV'] := -0.004858 ; # NA
+let ref_size['NG_COMP_HE'] := 0.113 ; # NA
+let c_inv['NG_COMP_HE'] := 8.79 ; # NA
+let c_maint['NG_COMP_HE'] := 1.099131 ; # NA
+let gwp_constr['NG_COMP_HE'] := 0 ; # NA
+let lifetime['NG_COMP_HE'] := 35 ; # NA
+let c_p['NG_COMP_HE'] := 1 ; # NA
+let trl['NG_COMP_HE'] := 9 ; # NA
+
+let layers_in_out['NG_COMP_MH','NG_HP'] := 1 ; # NA
+let layers_in_out['NG_COMP_MH','NG_MP'] := -1 ; # NA
+let layers_in_out['NG_COMP_MH','ELECTRICITY_MV'] := -0.0044572 ; # NA
+let ref_size['NG_COMP_MH'] := 0.10096 ; # NA
+let c_inv['NG_COMP_MH'] := 8.067536 ; # NA
+let c_maint['NG_COMP_MH'] := 1.008442 ; # NA
+let gwp_constr['NG_COMP_MH'] := 0 ; # NA
+let lifetime['NG_COMP_MH'] := 35 ; # NA
+let c_p['NG_COMP_MH'] := 1 ; # NA
+let trl['NG_COMP_MH'] := 9 ; # NA
+
+let layers_in_out['NG_COMP_LM','NG_MP'] := 1 ; # NA
+let layers_in_out['NG_COMP_LM','NG_LP'] := -1 ; # NA
+let layers_in_out['NG_COMP_LM','ELECTRICITY_MV'] := -0.0202881 ; # NA
+let ref_size['NG_COMP_LM'] := 0.007886396 ; # NA
+let c_inv['NG_COMP_LM'] := 36.721461 ; # NA
+let c_maint['NG_COMP_LM'] := 4.590183 ; # NA
+let gwp_constr['NG_COMP_LM'] := 0 ; # NA
+let lifetime['NG_COMP_LM'] := 35 ; # NA
+let c_p['NG_COMP_LM'] := 1 ; # NA
+let trl['NG_COMP_LM'] := 9 ; # NA
+
+# H2 grid
+
+let layers_in_out['H2_EXP_EH_COGEN','H2_EHP'] := -1 ; # NA
+let layers_in_out['H2_EXP_EH_COGEN','H2_HP'] := 1 ; # NA
+let layers_in_out['H2_EXP_EH_COGEN','ELECTRICITY_MV'] := 0.0072037 ; # NA
+let layers_in_out['H2_EXP_EH_COGEN','HEAT_LOW_T_DECEN'] := -0.0072037 ; # NA
+let ref_size['H2_EXP_EH_COGEN'] := 0.076 ; # NA
+let c_inv['H2_EXP_EH_COGEN'] := 13.03864; # NA
+let c_maint['H2_EXP_EH_COGEN'] := 1.6299830 ; # NA
+let gwp_constr['H2_EXP_EH_COGEN'] := 0 ; # NA
+let lifetime['H2_EXP_EH_COGEN'] := 35 ; # NA
+let c_p['H2_EXP_EH_COGEN'] := 1 ; # NA
+let trl['H2_EXP_EH_COGEN'] := 9 ; # NA
+
+let layers_in_out['H2_EXP_HM_COGEN','H2_HP'] := -1 ; # NA
+let layers_in_out['H2_EXP_HM_COGEN','H2_MP'] := 1 ; # NA
+let layers_in_out['H2_EXP_HM_COGEN','ELECTRICITY_MV'] := 0.0101922 ; # NA
+let layers_in_out['H2_EXP_HM_COGEN','HEAT_LOW_T_DECEN'] := -0.0101922 ; # NA
+let ref_size['H2_EXP_HM_COGEN'] := 0.044151554 ; # NA
+let c_inv['H2_EXP_HM_COGEN'] := 18.44782 ; # NA
+let c_maint['H2_EXP_HM_COGEN'] := 2.305978 ; # NA
+let gwp_constr['H2_EXP_HM_COGEN'] := 0 ; # NA
+let lifetime['H2_EXP_HM_COGEN'] := 35 ; # NA
+let c_p['H2_EXP_HM_COGEN'] := 1 ; # NA
+let trl['H2_EXP_HM_COGEN'] := 9 ; # NA
+
+let layers_in_out['H2_EXP_ML_COGEN','H2_MP'] := -1 ; # NA
+let layers_in_out['H2_EXP_ML_COGEN','H2_LP'] := 1 ; # NA
+let layers_in_out['H2_EXP_ML_COGEN','ELECTRICITY_MV'] := 0.0201494 ; # NA
+let layers_in_out['H2_EXP_ML_COGEN','HEAT_LOW_T_DECEN'] := -0.201494 ; # NA
+let ref_size['H2_EXP_ML_COGEN'] := 0.007940677 ; # NA
+let c_inv['H2_EXP_ML_COGEN'] := 36.47044 ; # NA
+let c_maint['H2_EXP_ML_COGEN'] := 4.558806 ; # NA
+let gwp_constr['H2_EXP_ML_COGEN'] := 0 ; # NA
+let lifetime['H2_EXP_ML_COGEN'] := 35 ; # NA
+let c_p['H2_EXP_ML_COGEN'] := 1 ; # NA
+let trl['H2_EXP_ML_COGEN'] := 9 ; # NA
+
+let layers_in_out['H2_EXP_EH','H2_EHP'] := -1 ; # NA
+let layers_in_out['H2_EXP_EH','H2_HP'] := 1 ; # NA
+let ref_size['H2_EXP_EH'] := 0.012416293 ; # NA
+let c_inv['H2_EXP_EH'] := 0.0563775 ; # NA
+let c_maint['H2_EXP_EH'] := 0.0045102 ; # NA
+let gwp_constr['H2_EXP_EH'] := 0 ; # NA
+let lifetime['H2_EXP_EH'] := 35 ; # NA
+let c_p['H2_EXP_EH'] := 1 ; # NA
+let trl['H2_EXP_EH'] := 9 ; # NA
+
+let layers_in_out['H2_EXP_HM','H2_HP'] := -1 ; # NA
+let layers_in_out['H2_EXP_HM','H2_MP'] := 1 ; # NA
+let ref_size['H2_EXP_HM'] := 0.008882739 ; # NA
+let c_inv['H2_EXP_HM'] := 0.0675467 ; # NA
+let c_maint['H2_EXP_HM'] := 0.0054037 ; # NA
+let gwp_constr['H2_EXP_HM'] := 0 ; # NA
+let lifetime['H2_EXP_HM'] := 35 ; # NA
+let c_p['H2_EXP_HM'] := 1 ; # NA
+let trl['H2_EXP_HM'] := 9 ; # NA
+
+let layers_in_out['H2_EXP_ML','H2_MP'] := -1 ; # NA
+let layers_in_out['H2_EXP_ML','H2_LP'] := 1 ; # NA
+let ref_size['H2_EXP_ML'] := 0.001011704 ; # NA
+let c_inv['H2_EXP_ML'] := 0.3953726 ; # NA
+let c_maint['H2_EXP_ML'] := 0.0316298 ; # NA
+let gwp_constr['H2_EXP_ML'] := 0 ; # NA
+let lifetime['H2_EXP_ML'] := 35 ; # NA
+let c_p['H2_EXP_ML'] := 1 ; # NA
+let trl['H2_EXP_ML'] := 9 ; # NA
+
+let layers_in_out['H2_COMP_HE','H2_EHP'] := 1 ; # NA
+let layers_in_out['H2_COMP_HE','H2_HP'] := -1 ; # NA
+let layers_in_out['H2_COMP_HE','ELECTRICITY_MV'] := -0.0072037 ; # NA
+let ref_size['H2_COMP_HE'] := 0.076 ; # NA
+let c_inv['H2_COMP_HE'] := 13.03864; # NA
+let c_maint['H2_COMP_HE'] := 1.6299830 ; # NA
+let gwp_constr['H2_COMP_HE'] := 0 ; # NA
+let lifetime['H2_COMP_HE'] := 35 ; # NA
+let c_p['H2_COMP_HE'] := 1 ; # NA
+let trl['H2_COMP_HE'] := 9 ; # NA
+
+let layers_in_out['H2_COMP_MH','H2_HP'] := 1 ; # NA
+let layers_in_out['H2_COMP_MH','H2_MP'] := -1 ; # NA
+let layers_in_out['H2_COMP_MH','ELECTRICITY_MV'] := -0.0101922 ; # NA
+let ref_size['H2_COMP_MH'] := 0.044151554 ; # NA
+let c_inv['H2_COMP_MH'] := 18.44782 ; # NA
+let c_maint['H2_COMP_MH'] := 2.305978 ; # NA
+let gwp_constr['H2_COMP_MH'] := 0 ; # NA
+let lifetime['H2_COMP_MH'] := 35 ; # NA
+let c_p['H2_COMP_MH'] := 1 ; # NA
+let trl['H2_COMP_MH'] := 9 ; # NA
+
+let layers_in_out['H2_COMP_LM','H2_MP'] := 1 ; # NA
+let layers_in_out['H2_COMP_LM','H2_LP'] := -1 ; # NA
+let layers_in_out['H2_COMP_LM','ELECTRICITY_MV'] := -0.0201494 ; # NA
+let ref_size['H2_COMP_LM'] := 0.007940677 ; # NA
+let c_inv['H2_COMP_LM'] := 36.47044 ; # NA
+let c_maint['H2_COMP_LM'] := 4.558806 ; # NA
+let gwp_constr['H2_COMP_LM'] := 0 ; # NA
+let lifetime['H2_COMP_LM'] := 35 ; # NA
+let c_p['H2_COMP_LM'] := 1 ; # NA
+let trl['H2_COMP_LM'] := 9 ; # NA
+
+
+let ref_size['EHV_GRID'] := 1.7 ; # NA
+let c_inv['EHV_GRID'] := 3.4 ; # NA
+let c_maint['EHV_GRID'] := 0 ; # NA
+let gwp_constr['EHV_GRID'] := 0 ; # NA
+let lifetime['EHV_GRID'] := 80 ; # NA
+let c_p['EHV_GRID'] := 1 ; # NA
+let trl['EHV_GRID'] := 9 ; # NA
+
+let ref_size['HV_GRID'] := 0.5 ; # NA
+let c_inv['HV_GRID'] := 5.2; # NA
+let c_maint['HV_GRID'] := 0 ; # NA
+let gwp_constr['HV_GRID'] := 0 ; # NA
+let lifetime['HV_GRID'] := 80 ; # NA
+let c_p['HV_GRID'] := 1 ; # NA
+let trl['HV_GRID'] := 9 ; # NA
+
+let ref_size['MV_GRID'] := 0.03 ; # NA
+let c_inv['MV_GRID'] := 53.3 ; # NA
+let c_maint['MV_GRID'] := 0 ; # NA
+let gwp_constr['MV_GRID'] := 0 ; # NA
+let lifetime['MV_GRID'] := 80 ; # NA
+let c_p['MV_GRID'] := 1 ; # NA
+let trl['MV_GRID'] := 9 ; # NA
+
+let ref_size['LV_GRID'] := 0.0003 ; # NA
+let c_inv['LV_GRID'] := 500 ; # NA
+let c_maint['LV_GRID'] := 0 ; # NA
+let gwp_constr['LV_GRID'] := 0 ; # NA
+let lifetime['LV_GRID'] := 80 ; # NA
+let c_p['LV_GRID'] := 1 ; # NA
+let trl['LV_GRID'] := 9 ; # NA
+
+let ref_size['EHP_H2_GRID'] := 12.133 ; # NA
+let c_inv['EHP_H2_GRID'] := 0.3262430 ; # NA
+let c_maint['EHP_H2_GRID'] := 0 ; # NA
+let gwp_constr['EHP_H2_GRID'] := 0 ; # NA
+let lifetime['EHP_H2_GRID'] := 80 ; # NA
+let c_p['EHP_H2_GRID'] := 1 ; # NA
+let trl['EHP_H2_GRID'] := 9 ; # NA
+
+let ref_size['HP_H2_GRID'] := 1.557; # NA
+let c_inv['HP_H2_GRID'] := 0.894799; # NA
+let c_maint['HP_H2_GRID'] := 0 ; # NA
+let gwp_constr['HP_H2_GRID'] := 0 ; # NA
+let lifetime['HP_H2_GRID'] := 80 ; # NA
+let c_p['HP_H2_GRID'] := 1 ; # NA
+let trl['HP_H2_GRID'] := 9 ; # NA
+
+let ref_size['MP_H2_GRID'] := 0.132; # NA
+let c_inv['MP_H2_GRID'] := 1.5573836 ; # NA
+let c_maint['MP_H2_GRID'] := 0 ; # NA
+let gwp_constr['MP_H2_GRID'] := 0 ; # NA
+let lifetime['MP_H2_GRID'] := 80 ; # NA
+let c_p['MP_H2_GRID'] := 1 ; # NA
+let trl['MP_H2_GRID'] := 9 ; # NA
+
+let ref_size['LP_H2_GRID'] := 0.002; # NA
+let c_inv['LP_H2_GRID'] := 557 ; # NA
+let c_maint['LP_H2_GRID'] := 0 ; # NA
+let gwp_constr['LP_H2_GRID'] := 0 ; # NA
+let lifetime['LP_H2_GRID'] := 80 ; # NA
+let c_p['LP_H2_GRID'] := 1 ; # NA
+let trl['LP_H2_GRID'] := 9 ; # NA
+
+let ref_size['EHP_NG_GRID'] := 51.5155850; # NA
+let c_inv['EHP_NG_GRID'] :=0.768297 ; # NA
+let c_maint['EHP_NG_GRID'] := 0 ; # NA
+let gwp_constr['EHP_NG_GRID'] := 0 ; # NA
+let lifetime['EHP_NG_GRID'] := 80 ; # NA
+let c_p['EHP_NG_GRID'] := 1 ; # NA
+let trl['EHP_NG_GRID'] := 9 ; # NA
+
+let ref_size['HP_NG_GRID'] := 6.1412 ; # NA
+let c_inv['HP_NG_GRID'] := 2.270385; # NA
+let c_maint['HP_NG_GRID'] := 0 ; # NA
+let gwp_constr['HP_NG_GRID'] := 0 ; # NA
+let lifetime['HP_NG_GRID'] := 80 ; # NA
+let c_p['HP_NG_GRID'] := 1 ; # NA
+let trl['HP_NG_GRID'] := 9 ; # NA
+
+let ref_size['MP_NG_GRID'] := 0.4255966 ; # NA
+let c_inv['MP_NG_GRID'] := 4.836562 ; # NA
+let c_maint['MP_NG_GRID'] := 0 ; # NA
+let gwp_constr['MP_NG_GRID'] := 0 ; # NA
+let lifetime['MP_NG_GRID'] := 80 ; # NA
+let c_p['MP_NG_GRID'] := 1 ; # NA
+let trl['MP_NG_GRID'] := 9 ; # NA
+
+let ref_size['LP_NG_GRID'] := 0.00047 ; # NA
+let c_inv['LP_NG_GRID'] := 135.9 ; # NA
+let c_maint['LP_NG_GRID'] := 0 ; # NA
+let gwp_constr['LP_NG_GRID'] := 0 ; # NA
+let lifetime['LP_NG_GRID'] := 80 ; # NA
+let c_p['LP_NG_GRID'] := 1 ; # NA
+let trl['LP_NG_GRID'] := 9 ; # NA

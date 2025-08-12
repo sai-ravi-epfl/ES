@@ -1,0 +1,1524 @@
+
+
+let layers_in_out['ALKALINE_ELECTROLYSIS','ELECTRICITY_HV'] := -1.72 ; # -
+let layers_in_out['ALKALINE_ELECTROLYSIS','H2_MP'] := 1 ; # -
+let layers_in_out['ALKALINE_ELECTROLYSIS','HEAT_LOW_T_DECEN'] := 0.26 ; # -
+let ref_size['ALKALINE_ELECTROLYSIS'] := 0.001 ; # GW
+let c_inv['ALKALINE_ELECTROLYSIS'] := 1345.2 ; # MCHF/GW
+let c_maint['ALKALINE_ELECTROLYSIS'] := 47.2 ; # MCHF/GW
+let gwp_constr['ALKALINE_ELECTROLYSIS'] := 0.21 ; # ktCO2-eq./GW
+let lifetime['ALKALINE_ELECTROLYSIS'] := 10 ; # y
+let c_p['ALKALINE_ELECTROLYSIS'] := 0.9 ; # -
+let trl['ALKALINE_ELECTROLYSIS'] := 8 ; # -
+let f_max["ALKALINE_ELECTROLYSIS"]:=20;
+
+
+let layers_in_out['AN_DIG_SI','ELECTRICITY_MV'] := 1 ; # GWh
+let layers_in_out['AN_DIG_SI','WET_BIOMASS'] := -7.72 ; # GWh
+let layers_in_out['AN_DIG_SI','HEAT_LOW_T_DHN'] := 1.21 ; # GWh
+let layers_in_out['AN_DIG_SI','CO2_A'] := 2.903247876 ; # kt/GWh
+let ref_size['AN_DIG_SI'] := 0.001 ; # 
+let c_inv['AN_DIG_SI'] := 1776 ; # 
+let c_maint['AN_DIG_SI'] := 147.9 ; # 
+let gwp_constr['AN_DIG_SI'] := 0 ; # 
+let lifetime['AN_DIG_SI'] := 25 ; # 
+let c_p['AN_DIG_SI'] := 1 ; # 
+let trl['AN_DIG_SI'] := 9 ; # 
+let fmin_perc['AN_DIG_SI'] := 0 ; # 
+let fmax_perc['AN_DIG_SI'] := 1 ; # 
+let f_min['AN_DIG_SI'] := 0 ; # 
+let f_max['AN_DIG_SI'] := 20 ; # 
+
+
+let layers_in_out['AN_DIG','SNG'] := 1 ; # 
+let layers_in_out['AN_DIG','WET_BIOMASS'] := -3.3462 ; # -
+let layers_in_out['AN_DIG','CO2_A'] := 1.0604 ; # -
+let ref_size['AN_DIG'] := 0.001 ; # GW
+let c_inv['AN_DIG'] := 1053 ; # MCHF/GW
+let c_maint['AN_DIG'] := 93.91 ; # MCHF/GW
+let gwp_constr['AN_DIG'] := 0 ; # 
+let lifetime['AN_DIG'] := 25 ; # 
+let c_p['AN_DIG'] := 1 ; # 
+let trl['AN_DIG'] := 9 ; # 
+let fmin_perc['AN_DIG'] := 0 ; # 
+let fmax_perc['AN_DIG'] := 1 ; # 
+let f_min['AN_DIG'] := 0 ; # 
+let f_max['AN_DIG'] := 20 ; # 
+
+let layers_in_out['BIOGAS_BIOMETHANE','ELECTRICITY_MV'] := -0.024419297 ; # GWh
+let layers_in_out['BIOGAS_BIOMETHANE','H2_MP'] := -1.191185229 ; # GWh
+let layers_in_out['BIOGAS_BIOMETHANE','HEAT_HIGH_T'] := 0.189398451 ; # GWh
+let layers_in_out['BIOGAS_BIOMETHANE','SNG'] := 1 ; # GWh
+let layers_in_out['BIOGAS_BIOMETHANE','CO2_C'] := -0.198 ; # kt
+let ref_size['BIOGAS_BIOMETHANE'] := 0.05 ; # 
+let c_inv['BIOGAS_BIOMETHANE'] := 1427.8 ; # MCHF/GW
+let c_maint['BIOGAS_BIOMETHANE'] := 71.39 ; # MCHF/GW
+let gwp_constr['BIOGAS_BIOMETHANE'] := 0 ; # 
+let lifetime['BIOGAS_BIOMETHANE'] := 20 ; # 
+let c_p['BIOGAS_BIOMETHANE'] := 1 ; # 
+let trl['BIOGAS_BIOMETHANE'] := 7 ; # 
+
+
+let layers_in_out['CCGT_CC','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['CCGT_CC','NG_HP'] := -1.91241 ; # NA
+let layers_in_out['CCGT_CC','CO2_E'] := 0.090236 ; # NA
+let layers_in_out['CCGT_CC','CO2_C'] := 0.288421 ; # NA
+let ref_size['CCGT_CC'] := 0.5 ; # NA
+let c_inv['CCGT_CC'] := 1273.26 ; # NA
+let c_maint['CCGT_CC'] := 30.23 ; # NA
+let gwp_constr['CCGT_CC'] := 183.79 ; # NA
+let lifetime['CCGT_CC'] := 25 ; # NA
+let c_p['CCGT_CC'] := 0.85 ; # NA
+let trl['CCGT_CC'] := 9 ; # NA
+
+
+let layers_in_out['CO2_EXPORT','CO2_S'] := -1;
+let ref_size['CO2_EXPORT'] := 0.001;  # ktCO₂/h
+let c_inv['CO2_EXPORT'] := 50;        # MCHF per ktCO₂/h capacity
+let c_maint['CO2_EXPORT'] := 1;       # MCHF/year
+let gwp_constr['CO2_EXPORT'] := 1;    # Embodied construction emissions
+let lifetime['CO2_EXPORT'] := 25;
+let c_p['CO2_EXPORT'] := 1;
+let trl['CO2_EXPORT'] := 9;
+let f_min['CO2_EXPORT'] := 0;
+let f_max['CO2_EXPORT'] := 0;  # conservative case — update dynamically!
+let fmin_perc['CO2_EXPORT'] := 0;
+let fmax_perc['CO2_EXPORT'] := 1;
+
+
+let layers_in_out['CCGT','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['CCGT','NG_HP'] := -1.5873 ; # NA
+let layers_in_out['CCGT','CO2_A'] := 0.314285 ; # NA
+let ref_size['CCGT'] := 0.5 ; # NA
+let c_inv['CCGT'] := 824.41 ; # NA
+let c_maint['CCGT'] := 21.07 ; # NA
+let gwp_constr['CCGT'] := 183.79 ; # NA
+let lifetime['CCGT'] := 25 ; # NA
+let c_p['CCGT'] := 0.85 ; # NA
+let trl['CCGT'] := 9 ; # NA
+let fmin_perc['CCGT'] := 0 ; # 
+let fmax_perc['CCGT'] := 1 ; # 
+let f_min['CCGT'] := 0 ; # 
+let f_max['CCGT'] := 10 ; # 
+
+let layers_in_out['CO2_METHANOL','H2_MP'] := -1.5 ; # NA
+let layers_in_out['CO2_METHANOL','METHANOL'] := 1 ; # NA
+let layers_in_out['CO2_METHANOL','CO2_C'] := -0.248369 ; # NA
+let ref_size['CO2_METHANOL'] := 0.001 ; # NA
+let c_inv['CO2_METHANOL'] := 1793.7 ; # NA
+let c_maint['CO2_METHANOL'] := 89.7 ; # NA
+let gwp_constr['CO2_METHANOL'] := 2 ; # NA
+let lifetime['CO2_METHANOL'] := 25 ; # NA
+let c_p['CO2_METHANOL'] := 0.86 ; # NA
+let trl['CO2_METHANOL'] := 6 ; # NA
+
+
+let layers_in_out['CO2_STO','CO2_CS'] := 1 ; # kt/h
+let layers_in_out['CO2_STO','CO2_C'] := -1 ; # kt/h
+let layers_in_out['CO2_STO','ELECTRICITY_MV'] := -1e-04 ; #  NA deep saline value
+let ref_size['CO2_STO'] := 1e-06 ; # kt
+let c_inv['CO2_STO'] :=  0.02; #0.00154  0.02  deep saline 0.00405
+let c_maint['CO2_STO'] := 0.000021 ; # 
+let gwp_constr['CO2_STO'] := 0 ; # 
+let lifetime['CO2_STO'] := 20 ; # 
+let c_p['CO2_STO'] := 1 ; # 
+let trl['CO2_STO'] := 5 ; # 
+let fmin_perc['CO2_STO'] := 0 ; # 
+let fmax_perc['CO2_STO'] := 1 ; # 
+let f_min['CO2_STO'] := 0 ; # 
+let f_max['CO2_STO'] := 1000000 ; # 
+
+
+let layers_in_out['CO2_TO_JETFUELS','H2_MP'] := -1.19047619 ; # GWh
+let layers_in_out['CO2_TO_JETFUELS','JETFUEL'] := 1 ; # GWh
+let layers_in_out['CO2_TO_JETFUELS','CO2_C'] := -0.26002736 ; # kt
+let ref_size['CO2_TO_JETFUELS'] := 0.144 ; # GW
+let c_inv['CO2_TO_JETFUELS'] := 971.64 ; # MCHF/GW
+let c_maint['CO2_TO_JETFUELS'] := 48.6 ; # MCHF/GW
+let gwp_constr['CO2_TO_JETFUELS'] := 0 ; # 
+let lifetime['CO2_TO_JETFUELS'] := 20 ; # 
+let c_p['CO2_TO_JETFUELS'] := 1 ; # 
+let trl['CO2_TO_JETFUELS'] := 4 ; # 
+
+
+let layers_in_out['CO2-To-Diesel','DIESEL'] := 1 ; # NA
+let layers_in_out['CO2-To-Diesel','GASOLINE'] := 0.3877 ; # NA
+let layers_in_out['CO2-To-Diesel','H2_MP'] := -1.5385 ; # NA
+let layers_in_out['CO2-To-Diesel','CO2_C'] := -0.3614 ; # NA
+let ref_size['CO2-To-Diesel'] := 0.001 ; # NA
+let c_inv['CO2-To-Diesel'] := 680.75 ; # NA
+let c_maint['CO2-To-Diesel'] := 68 ; # NA
+let gwp_constr['CO2-To-Diesel'] := 0 ; # NA
+let lifetime['CO2-To-Diesel'] := 15 ; # NA
+let c_p['CO2-To-Diesel'] := 0.86 ; # NA
+let trl['CO2-To-Diesel'] := 7 ; # NA
+let fmin_perc['CO2-To-Diesel'] := 0 ; # 
+let fmax_perc['CO2-To-Diesel'] := 1 ; # 
+let f_min['CO2-To-Diesel'] := 0 ; # 
+let f_max['CO2-To-Diesel'] := 10 ; # 
+
+
+let layers_in_out['COAL_IGCC_CC','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['COAL_IGCC_CC','COAL'] := -2.204643 ; # NA
+let layers_in_out['COAL_IGCC_CC','CO2_E'] := 0.072079 ; # NA
+let layers_in_out['COAL_IGCC_CC','CO2_C'] := 0.630366 ; # NA
+let ref_size['COAL_IGCC_CC'] := 0.5 ; # NA
+let c_inv['COAL_IGCC_CC'] := 6044.78 ; # NA
+let c_maint['COAL_IGCC_CC'] := 73.86 ; # NA
+let gwp_constr['COAL_IGCC_CC'] := 331.6 ; # NA
+let lifetime['COAL_IGCC_CC'] := 35 ; # NA
+let c_p['COAL_IGCC_CC'] := 0.856 ; # NA
+let trl['COAL_IGCC_CC'] := 9 ; # NA
+let fmin_perc['COAL_IGCC_CC'] := 0 ; # 
+let fmax_perc['COAL_IGCC_CC'] := 1 ; # 
+let f_min['COAL_IGCC_CC'] := 0 ; # 
+let f_max['COAL_IGCC_CC'] := 10 ; # 
+
+
+let layers_in_out['COAL_IGCC','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['COAL_IGCC','COAL'] := -1.8519 ; # NA
+let layers_in_out['COAL_IGCC','CO2_A'] := 0.160924 ; # NA
+let ref_size['COAL_IGCC'] := 0.5 ; # NA
+let c_inv['COAL_IGCC'] := 3466.2 ; # NA
+let c_maint['COAL_IGCC'] := 52.27 ; # NA
+let gwp_constr['COAL_IGCC'] := 331.6 ; # NA
+let lifetime['COAL_IGCC'] := 35 ; # NA
+let c_p['COAL_IGCC'] := 0.856 ; # NA
+let trl['COAL_IGCC'] := 9 ; # NA
+let fmin_perc['COAL_IGCC'] := 0 ; # 
+let fmax_perc['COAL_IGCC'] := 1 ; # 
+let f_min['COAL_IGCC'] := 0 ; # 
+let f_max['COAL_IGCC'] := 10 ; # 
+
+
+
+let layers_in_out['COAL_US_CC','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['COAL_US_CC','COAL'] := -2.957681 ; # NA
+let layers_in_out['COAL_US_CC','CO2_E'] := 0.227155 ; # NA
+let layers_in_out['COAL_US_CC','CO2_C'] := 0.715223 ; # NA
+let ref_size['COAL_US_CC'] := 0.5 ; # NA
+let c_inv['COAL_US_CC'] := 4327.26 ; # NA
+let c_maint['COAL_US_CC'] := 67.58 ; # NA
+let gwp_constr['COAL_US_CC'] := 331.6 ; # NA
+let lifetime['COAL_US_CC'] := 35 ; # NA
+let c_p['COAL_US_CC'] := 0.868 ; # NA
+let trl['COAL_US_CC'] := 9 ; # NA
+let fmin_perc['COAL_US_CC'] := 0 ; # 
+let fmax_perc['COAL_US_CC'] := 1 ; # 
+let f_min['COAL_US_CC'] := 0 ; # 
+let f_max['COAL_US_CC'] := 10 ; # 
+
+
+let layers_in_out['COAL_US','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['COAL_US','COAL'] := -2.0408 ; # NA
+let layers_in_out['COAL_US','CO2_A'] := 0.177338 ; # NA
+let ref_size['COAL_US'] := 0.5 ; # NA
+let c_inv['COAL_US'] := 2687.59 ; # NA
+let c_maint['COAL_US'] := 31.72 ; # NA
+let gwp_constr['COAL_US'] := 331.6 ; # NA
+let lifetime['COAL_US'] := 35 ; # NA
+let c_p['COAL_US'] := 0.868 ; # NA
+let trl['COAL_US'] := 9 ; # NA
+let fmin_perc['COAL_US'] := 0 ; # 
+let fmax_perc['COAL_US'] := 1 ; # 
+let f_min['COAL_US'] := 0 ; # 
+let f_max['COAL_US'] := 10 ; # 
+
+
+let layers_in_out['CROPS_TO_ETHANOL','WET_BIOMASS'] := -1.785714 ; # GW
+let layers_in_out['CROPS_TO_ETHANOL','ETHANOL'] := 1 ; # GW
+let layers_in_out['CROPS_TO_ETHANOL','CO2_A'] := 0.413612228 ; # kt/h
+let ref_size['CROPS_TO_ETHANOL'] := 0.001 ; # 
+let c_inv['CROPS_TO_ETHANOL'] := 2236 ; # MCHF/GW
+let c_maint['CROPS_TO_ETHANOL'] := 156.72 ; # MCHF/GW
+let gwp_constr['CROPS_TO_ETHANOL'] := 0 ; # 
+let lifetime['CROPS_TO_ETHANOL'] := 20 ; # 
+let c_p['CROPS_TO_ETHANOL'] := 0.86 ; # 
+let trl['CROPS_TO_ETHANOL'] := 8 ; # 
+
+
+let layers_in_out['CROPS_TO_JETFUELS','WET_BIOMASS'] := -3.4129 ; # GW
+let layers_in_out['CROPS_TO_JETFUELS','JETFUEL'] := 1 ; # GW
+let layers_in_out['CROPS_TO_JETFUELS','CO2_A'] := 1.02348 ; # kt/h
+let ref_size['CROPS_TO_JETFUELS'] := 0.001 ; # 
+let c_inv['CROPS_TO_JETFUELS'] := 2942 ; # MCHF/GW
+let c_maint['CROPS_TO_JETFUELS'] := 148 ; # MCHF/GW
+let gwp_constr['CROPS_TO_JETFUELS'] := 0 ; # 
+let lifetime['CROPS_TO_JETFUELS'] := 20 ; # 
+let c_p['CROPS_TO_JETFUELS'] := 0.86 ; # 
+let trl['CROPS_TO_JETFUELS'] := 6 ; # 
+
+
+
+
+let layers_in_out['DAC_HT','ELECTRICITY_MV'] := -1.535 ; # GWh
+let layers_in_out['DAC_HT','CO2_E'] := -1 ; # ktCO2
+let layers_in_out['DAC_HT','CO2_C'] := 1 ; # ktCO2
+let ref_size['DAC_HT'] := 1e-04 ; # 
+let c_inv['DAC_HT'] := 0.94 ; # MCHF/(ktCO2*y)
+let c_maint['DAC_HT'] := 0.03478 ; # MCHF/(ktCO2*y)
+let gwp_constr['DAC_HT'] := 0 ; # 
+let lifetime['DAC_HT'] := 25 ; # y
+let c_p['DAC_HT'] := 0.85 ; # 
+let trl['DAC_HT'] := 5 ; # 
+
+
+let layers_in_out['DAC_LT','ELECTRICITY_MV'] := -0.25 ; # GWh
+let layers_in_out['DAC_LT','HEAT_HIGH_T'] := -1.75 ; # GWh
+let layers_in_out['DAC_LT','CO2_E'] := -1 ; # ktCO2
+let layers_in_out['DAC_LT','CO2_C'] := 1 ; # ktCO2
+let ref_size['DAC_LT'] := 1e-04 ; # 
+let c_inv['DAC_LT'] := 0.8103 ; # MCHF/(ktCO2*y)
+let c_maint['DAC_LT'] := 0.032412 ; # MCHF/(ktCO2*y)
+let gwp_constr['DAC_LT'] := 0 ; # 
+let lifetime['DAC_LT'] := 20 ; # y
+let c_p['DAC_LT'] := 0.85 ; # 
+let trl['DAC_LT'] := 5 ; # 
+
+
+let layers_in_out['DEC_ADVCOGEN_H2','ELECTRICITY_MV'] := 2.6364 ; # GWh
+let layers_in_out['DEC_ADVCOGEN_H2','H2_MP'] := -4.5455 ; # GWh
+let layers_in_out['DEC_ADVCOGEN_H2','HEAT_LOW_T_DECEN'] := 1 ; # GWh
+let ref_size['DEC_ADVCOGEN_H2'] := 1e-05 ; # 
+let c_inv['DEC_ADVCOGEN_H2'] := 7734.03 ; # 
+let c_maint['DEC_ADVCOGEN_H2'] := 154.68 ; # 
+let gwp_constr['DEC_ADVCOGEN_H2'] := 2193.45 ; # 
+let lifetime['DEC_ADVCOGEN_H2'] := 20 ; # 
+let c_p['DEC_ADVCOGEN_H2'] := 0.285 ; # 
+let trl['DEC_ADVCOGEN_H2'] := 9 ; # 
+let fmin_perc['DEC_ADVCOGEN_H2'] := 0 ; # 
+let fmax_perc['DEC_ADVCOGEN_H2'] := 1 ; # 
+let f_min['DEC_ADVCOGEN_H2'] := 0 ; # 
+#let f_max['DEC_ADVCOGEN_H2'] := 0 ; # 
+let f_max['DEC_ADVCOGEN_H2'] := 20 ; # 
+
+
+let layers_in_out['DEC_BOILER_GAS','NG_LP'] := -1.0204 ; # NA
+let layers_in_out['DEC_BOILER_GAS','CO2_E'] := 0.202039 ; # NA
+let layers_in_out['DEC_BOILER_GAS','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_BOILER_GAS'] := 1e-05 ; # NA
+let c_inv['DEC_BOILER_GAS'] := 169.3 ; # NA
+let c_maint['DEC_BOILER_GAS'] := 5.08 ; # NA
+let gwp_constr['DEC_BOILER_GAS'] := 21.09 ; # NA
+let lifetime['DEC_BOILER_GAS'] := 17 ; # NA
+let c_p['DEC_BOILER_GAS'] := 0.285 ; # NA
+let trl['DEC_BOILER_GAS'] := 9 ; # NA
+let fmin_perc['DEC_BOILER_GAS'] := 0 ; # 
+let fmax_perc['DEC_BOILER_GAS'] := 1 ; # 
+let f_min['DEC_BOILER_GAS'] := 0 ; # 
+let f_max['DEC_BOILER_GAS'] := 30 ; # 
+
+
+let layers_in_out['DEC_BOILER_OIL','LFO'] := -1.0204 ; # NA
+let layers_in_out['DEC_BOILER_OIL','CO2_E'] := 0.274295 ; # NA
+let layers_in_out['DEC_BOILER_OIL','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_BOILER_OIL'] := 1e-05 ; # NA
+let c_inv['DEC_BOILER_OIL'] := 152.05 ; # NA
+let c_maint['DEC_BOILER_OIL'] := 9.12 ; # NA
+let gwp_constr['DEC_BOILER_OIL'] := 21.09 ; # NA
+let lifetime['DEC_BOILER_OIL'] := 17 ; # NA
+let c_p['DEC_BOILER_OIL'] := 0.285 ; # NA
+let trl['DEC_BOILER_OIL'] := 9 ; # NA
+let fmin_perc['DEC_BOILER_OIL'] := 0 ; # 
+let fmax_perc['DEC_BOILER_OIL'] := 1 ; # 
+let f_min['DEC_BOILER_OIL'] := 0 ; # 
+let f_max['DEC_BOILER_OIL'] := 30 ; # 
+
+
+
+let layers_in_out['DEC_BOILER_WOOD','WOOD'] := -1.1765 ; # GWh
+let layers_in_out['DEC_BOILER_WOOD','CO2_E'] := 0.456759 ; # kt
+let layers_in_out['DEC_BOILER_WOOD','HEAT_LOW_T_DECEN'] := 1 ; # GWh
+let ref_size['DEC_BOILER_WOOD'] := 1e-05 ; # GW
+let c_inv['DEC_BOILER_WOOD'] := 493.84 ; # MCHF/GW
+let c_maint['DEC_BOILER_WOOD'] := 17.28 ; # 
+let gwp_constr['DEC_BOILER_WOOD'] := 21.09 ; # 
+let lifetime['DEC_BOILER_WOOD'] := 17 ; # 
+let c_p['DEC_BOILER_WOOD'] := 0.285 ; # 
+let trl['DEC_BOILER_WOOD'] := 9 ; # 
+let fmin_perc['DEC_BOILER_WOOD'] := 0 ; # 
+let fmax_perc['DEC_BOILER_WOOD'] := 1 ; # 
+let f_min['DEC_BOILER_WOOD'] := 0 ; # 
+let f_max['DEC_BOILER_WOOD'] := 30 ; # 
+
+
+let layers_in_out['DEC_COGEN_GAS','ELECTRICITY_LV'] := 0.9565 ; # NA
+let layers_in_out['DEC_COGEN_GAS','NG_LP'] := -2.1739 ; # NA
+let layers_in_out['DEC_COGEN_GAS','CO2_E'] := 0.430432 ; # NA
+let layers_in_out['DEC_COGEN_GAS','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_COGEN_GAS'] := 5e-06 ; # NA
+let c_inv['DEC_COGEN_GAS'] := 1503.64 ; # NA
+let c_maint['DEC_COGEN_GAS'] := 98.9 ; # NA
+let gwp_constr['DEC_COGEN_GAS'] := 1024.32 ; # NA
+let lifetime['DEC_COGEN_GAS'] := 20 ; # NA
+let c_p['DEC_COGEN_GAS'] := 0.285 ; # NA
+let trl['DEC_COGEN_GAS'] := 9 ; # NA
+let fmin_perc['DEC_COGEN_GAS'] := 0 ; # 
+let fmax_perc['DEC_COGEN_GAS'] := 1 ; # 
+let f_min['DEC_COGEN_GAS'] := 0 ; # 
+let f_max['DEC_COGEN_GAS'] := 30 ; # 
+
+
+let layers_in_out['DEC_COGEN_OIL','ELECTRICITY_LV'] := 0.907 ; # NA
+let layers_in_out['DEC_COGEN_OIL','LFO'] := -2.3256 ; # NA
+let layers_in_out['DEC_COGEN_OIL','CO2_E'] := 0.625149 ; # NA
+let layers_in_out['DEC_COGEN_OIL','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_COGEN_OIL'] := 1e-05 ; # NA
+let c_inv['DEC_COGEN_OIL'] := 1394.21 ; # NA
+let c_maint['DEC_COGEN_OIL'] := 87.53 ; # NA
+let gwp_constr['DEC_COGEN_OIL'] := 1024.32 ; # NA
+let lifetime['DEC_COGEN_OIL'] := 20 ; # NA
+let c_p['DEC_COGEN_OIL'] := 0.285 ; # NA
+let trl['DEC_COGEN_OIL'] := 9 ; # NA
+let fmin_perc['DEC_COGEN_OIL'] := 0 ; # 
+let fmax_perc['DEC_COGEN_OIL'] := 1 ; # 
+let f_min['DEC_COGEN_OIL'] := 0 ; # 
+let f_max['DEC_COGEN_OIL'] := 30 ; # 
+
+
+let layers_in_out['DEC_DIRECT_ELEC','ELECTRICITY_LV'] := -1 ; # NA
+let layers_in_out['DEC_DIRECT_ELEC','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_DIRECT_ELEC'] := 1e-05 ; # NA
+let c_inv['DEC_DIRECT_ELEC'] := 42.69 ; # NA
+let c_maint['DEC_DIRECT_ELEC'] := 0.19 ; # NA
+let gwp_constr['DEC_DIRECT_ELEC'] := 1.47 ; # NA
+let lifetime['DEC_DIRECT_ELEC'] := 15 ; # NA
+let c_p['DEC_DIRECT_ELEC'] := 0.285 ; # NA
+let trl['DEC_DIRECT_ELEC'] := 9 ; # NA
+let fmin_perc['DEC_DIRECT_ELEC'] := 0 ; # 
+let fmax_perc['DEC_DIRECT_ELEC'] := 1 ; # 
+let f_min['DEC_DIRECT_ELEC'] := 0 ; # 
+let f_max['DEC_DIRECT_ELEC'] := 30 ; # 
+
+
+let layers_in_out['DEC_HP_ELEC','ELECTRICITY_LV'] := -0.3333 ; # NA
+let layers_in_out['DEC_HP_ELEC','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_HP_ELEC'] := 1e-05 ; # NA
+let c_inv['DEC_HP_ELEC'] := 525.45 ; # NA
+let c_maint['DEC_HP_ELEC'] := 22.48 ; # NA
+let gwp_constr['DEC_HP_ELEC'] := 164.89 ; # NA
+let lifetime['DEC_HP_ELEC'] := 18 ; # NA
+let c_p['DEC_HP_ELEC'] := 0.285 ; # NA
+let trl['DEC_HP_ELEC'] := 9 ; # NA
+let fmin_perc['DEC_HP_ELEC'] := 0 ; # 
+let fmax_perc['DEC_HP_ELEC'] := 1 ; # 
+let f_min['DEC_HP_ELEC'] := 0 ; # 
+let f_max['DEC_HP_ELEC'] := 50 ; # 
+
+
+let layers_in_out['DEC_SOLAR','RES_SOLAR'] := -1 ; # NA
+let layers_in_out['DEC_SOLAR','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_SOLAR'] := 1e-05 ; # NA
+let c_inv['DEC_SOLAR'] := 1975 ; # NA 767.9
+let c_maint['DEC_SOLAR'] := 22.22 ; # NA 8.64
+let gwp_constr['DEC_SOLAR'] := 221.22 ; # NA
+let lifetime['DEC_SOLAR'] := 20 ; # NA
+let c_p['DEC_SOLAR'] := 1 ; # NA
+let trl['DEC_SOLAR'] := 9 ; # NA
+let fmin_perc['DEC_SOLAR'] := 0 ; # 
+let fmax_perc['DEC_SOLAR'] := 1 ; #
+let f_min['DEC_SOLAR'] := 0 ; # 
+let f_max['DEC_SOLAR'] := 30 ; # 
+let c_p_t['DEC_SOLAR',1] := 0.065 ; # 
+let c_p_t['DEC_SOLAR',2] := 0.091 ; # 
+let c_p_t['DEC_SOLAR',3] := 0.12 ; # 
+let c_p_t['DEC_SOLAR',4] := 0.123 ; # 
+let c_p_t['DEC_SOLAR',5] := 0.141 ; # 
+let c_p_t['DEC_SOLAR',6] := 0.152 ; # 
+let c_p_t['DEC_SOLAR',7] := 0.161 ; # 
+let c_p_t['DEC_SOLAR',8] := 0.149 ; # 
+let c_p_t['DEC_SOLAR',9] := 0.135 ; # 
+let c_p_t['DEC_SOLAR',10] := 0.101 ; # 
+let c_p_t['DEC_SOLAR',11] := 0.068 ; # 
+let c_p_t['DEC_SOLAR',12] := 0.055 ; # 
+let out_max["DEC_SOLAR"]:=3000;#0.15
+
+
+let layers_in_out['DEC_THHP_GAS','NG_LP'] := -0.6667 ; # NA
+let layers_in_out['DEC_THHP_GAS','CO2_E'] := 0.132007 ; # NA
+let layers_in_out['DEC_THHP_GAS','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let ref_size['DEC_THHP_GAS'] := 1e-05 ; # NA
+let c_inv['DEC_THHP_GAS'] := 337.12 ; # NA
+let c_maint['DEC_THHP_GAS'] := 10.11 ; # NA
+let gwp_constr['DEC_THHP_GAS'] := 381.93 ; # NA
+let lifetime['DEC_THHP_GAS'] := 20 ; # NA
+let c_p['DEC_THHP_GAS'] := 0.285 ; # NA
+let trl['DEC_THHP_GAS'] := 9 ; # NA
+
+
+let layers_in_out['DEEP_SALINE','ELECTRICITY_MV'] := -0.0000001 ; # -1e-04 NA
+let layers_in_out['DEEP_SALINE','CO2_E'] := 0.05 ; # NA
+let layers_in_out['DEEP_SALINE','CO2_C'] := -1 ; # NA
+let layers_in_out['DEEP_SALINE','CO2_S'] := 0.95 ; # NA
+let ref_size['DEEP_SALINE'] := 1e-04 ; # NA
+let c_inv['DEEP_SALINE'] := 0.00405 ; # NA    for norway 0.025 Million USD/kt CO2
+let c_maint['DEEP_SALINE'] := 0 ; # NA
+let gwp_constr['DEEP_SALINE'] := 0 ; # NA
+let lifetime['DEEP_SALINE'] := 25 ; # NA
+let c_p['DEEP_SALINE'] := 0.85 ; # NA
+let trl['DEEP_SALINE'] := 7 ; # NA
+let fmin_perc['DEEP_SALINE'] := 0 ; # 
+let fmax_perc['DEEP_SALINE'] := 1 ; # 
+let f_min['DEEP_SALINE'] := 0 ; # 
+let f_max['DEEP_SALINE'] := 20 ; # 
+
+
+let layers_in_out['DHN_BOILER_GAS','NG_MP'] := -1.0204 ; # NA
+let layers_in_out['DHN_BOILER_GAS','HEAT_LOW_T_DHN'] := 1 ; # NA
+let layers_in_out['DHN_BOILER_GAS','CO2_A'] := 0.202039 ; # NA
+let ref_size['DHN_BOILER_GAS'] := 0.01 ; # NA
+let c_inv['DHN_BOILER_GAS'] := 62.89 ; # NA
+let c_maint['DHN_BOILER_GAS'] := 1.26 ; # NA
+let gwp_constr['DHN_BOILER_GAS'] := 12.32 ; # NA
+let lifetime['DHN_BOILER_GAS'] := 17 ; # NA
+let c_p['DHN_BOILER_GAS'] := 0.95 ; # NA
+let trl['DHN_BOILER_GAS'] := 9 ; # NA
+let fmin_perc['DHN_BOILER_GAS'] := 0 ; # 
+let fmax_perc['DHN_BOILER_GAS'] := 1 ; # 
+let f_min['DHN_BOILER_GAS'] := 0 ; # 
+let f_max['DHN_BOILER_GAS'] := 30 ; # 
+
+
+let layers_in_out['DHN_BOILER_OIL','LFO'] := -1.1461 ; # NA
+let layers_in_out['DHN_BOILER_OIL','HEAT_LOW_T_DHN'] := 1 ; # NA
+let layers_in_out['DHN_BOILER_OIL','CO2_A'] := 0.308085 ; # NA
+let ref_size['DHN_BOILER_OIL'] := 0.01 ; # NA
+let c_inv['DHN_BOILER_OIL'] := 58.58 ; # NA
+let c_maint['DHN_BOILER_OIL'] := 1.26 ; # NA
+let gwp_constr['DHN_BOILER_OIL'] := 12.32 ; # NA
+let lifetime['DHN_BOILER_OIL'] := 17 ; # NA
+let c_p['DHN_BOILER_OIL'] := 0.95 ; # NA
+let trl['DHN_BOILER_OIL'] := 9 ; # NA
+let fmin_perc['DHN_BOILER_OIL'] := 0 ; # 
+let fmax_perc['DHN_BOILER_OIL'] := 1 ; # 
+let f_min['DHN_BOILER_OIL'] := 0 ; # 
+let f_max['DHN_BOILER_OIL'] := 30 ; # 
+
+
+
+let layers_in_out['DHN_BOILER_WOOD','WOOD'] := -1.1568 ; # NA
+let layers_in_out['DHN_BOILER_WOOD','HEAT_LOW_T_DHN'] := 1 ; # NA
+let layers_in_out['DHN_BOILER_WOOD','CO2_A'] := 0.449111 ; # NA
+let ref_size['DHN_BOILER_WOOD'] := 0.01 ; # NA
+let c_inv['DHN_BOILER_WOOD'] := 123 ; # NA
+let c_maint['DHN_BOILER_WOOD'] := 2.46 ; # NA
+let gwp_constr['DHN_BOILER_WOOD'] := 28.87 ; # NA
+let lifetime['DHN_BOILER_WOOD'] := 17 ; # NA
+let c_p['DHN_BOILER_WOOD'] := 0.9 ; # NA
+let trl['DHN_BOILER_WOOD'] := 9 ; # NA
+let fmin_perc['DHN_BOILER_WOOD'] := 0 ; # 
+let fmax_perc['DHN_BOILER_WOOD'] := 1 ; # 
+let f_min['DHN_BOILER_WOOD'] := 0 ; # 
+let f_max['DHN_BOILER_WOOD'] := 0 ; # 
+
+
+let layers_in_out['DHN_COGEN_GAS','ELECTRICITY_MV'] := 1 ; # NA
+let layers_in_out['DHN_COGEN_GAS','NG_MP'] := -2 ; # NA
+let layers_in_out['DHN_COGEN_GAS','HEAT_LOW_T_DHN'] := 0.8 ; # NA
+let layers_in_out['DHN_COGEN_GAS','CO2_A'] := 0.396 ; # NA
+let ref_size['DHN_COGEN_GAS'] := 0.02 ; # NA
+let c_inv['DHN_COGEN_GAS'] := 1339.67 ; # NA
+let c_maint['DHN_COGEN_GAS'] := 40.08 ; # NA
+let gwp_constr['DHN_COGEN_GAS'] := 490.88 ; # NA
+let lifetime['DHN_COGEN_GAS'] := 25 ; # NA
+let c_p['DHN_COGEN_GAS'] := 0.85 ; # NA
+let trl['DHN_COGEN_GAS'] := 9 ; # NA
+let fmin_perc['DHN_COGEN_GAS'] := 0 ; # 
+let fmax_perc['DHN_COGEN_GAS'] := 1 ; # 
+let f_min['DHN_COGEN_GAS'] := 0 ; # 
+let f_max['DHN_COGEN_GAS'] := 30 ; # 
+
+
+let layers_in_out['DHN_COGEN_WASTE','ELECTRICITY_MV'] := 0.4444 ; # NA
+let layers_in_out['DHN_COGEN_WASTE','WASTE'] := -2.2222 ; # NA
+let layers_in_out['DHN_COGEN_WASTE','HEAT_LOW_T_DHN'] := 1 ; # NA
+let layers_in_out['DHN_COGEN_WASTE','CO2_A'] := 1.202667*0.574813011 ; # NA
+let ref_size['DHN_COGEN_WASTE'] := 0.02 ; # NA
+let c_inv['DHN_COGEN_WASTE'] := 3126.67 ; # NA
+let c_maint['DHN_COGEN_WASTE'] := 118.88 ; # NA
+let gwp_constr['DHN_COGEN_WASTE'] := 647.82 ; # NA
+let lifetime['DHN_COGEN_WASTE'] := 25 ; # NA
+let c_p['DHN_COGEN_WASTE'] := 0.85 ; # NA
+let trl['DHN_COGEN_WASTE'] := 9 ; # NA
+let fmin_perc['DHN_COGEN_WASTE'] := 0 ; # 
+let fmax_perc['DHN_COGEN_WASTE'] := 1 ; # 
+let f_min['DHN_COGEN_WASTE'] := 0 ; # 
+let f_max['DHN_COGEN_WASTE'] := 30 ; # 
+
+
+let layers_in_out['DHN_COGEN_WOOD','ELECTRICITY_MV'] := 0.3396 ; # 
+let layers_in_out['DHN_COGEN_WOOD','WOOD'] := -1.8868 ; # 
+let layers_in_out['DHN_COGEN_WOOD','HEAT_LOW_T_DHN'] := 1 ; # 
+let layers_in_out['DHN_COGEN_WOOD','CO2_A'] := 0.732522 ; # 
+let ref_size['DHN_COGEN_WOOD'] := 0.02 ; # 
+let c_inv['DHN_COGEN_WOOD'] := 1154.18 ; # MCHF/GW
+let c_maint['DHN_COGEN_WOOD'] := 43.24 ; # MCHF/GW
+let gwp_constr['DHN_COGEN_WOOD'] := 165.33 ; # 
+let lifetime['DHN_COGEN_WOOD'] := 25 ; # 
+let c_p['DHN_COGEN_WOOD'] := 0.85 ; # 
+let trl['DHN_COGEN_WOOD'] := 9 ; #
+let fmin_perc['DHN_COGEN_WOOD'] := 0 ; # 
+let fmax_perc['DHN_COGEN_WOOD'] := 1 ; # 
+let f_min['DHN_COGEN_WOOD'] := 0 ; # 
+let f_max['DHN_COGEN_WOOD'] := 30 ; # 
+
+
+let layers_in_out['DEC_COGEN_WOOD','ELECTRICITY_MV'] := 0.3396 ; # 
+let layers_in_out['DEC_COGEN_WOOD','WOOD'] := -1.8868 ; # 
+let layers_in_out['DEC_COGEN_WOOD','HEAT_LOW_T_DECEN'] := 1 ; # 
+let layers_in_out['DEC_COGEN_WOOD','CO2_A'] := 0.732522 ; # 
+let ref_size['DEC_COGEN_WOOD'] := 0.002 ; # 
+let c_inv['DEC_COGEN_WOOD'] := 1154.18 ; #*1.2 MCHF/GW
+let c_maint['DEC_COGEN_WOOD'] := 43.24 ; #*1.2 MCHF/GW
+let gwp_constr['DEC_COGEN_WOOD'] := 165.33 ; # 
+let lifetime['DEC_COGEN_WOOD'] := 25 ; # 
+let c_p['DEC_COGEN_WOOD'] := 0.85 ; # 
+let trl['DEC_COGEN_WOOD'] := 9 ; #  
+let fmin_perc['DEC_COGEN_WOOD'] := 0 ; # 
+let fmax_perc['DEC_COGEN_WOOD'] := 1 ; # 
+let f_min['DEC_COGEN_WOOD'] := 0 ; # 
+let f_max['DEC_COGEN_WOOD'] := 30 ; # 
+let out_max["DEC_COGEN_WOOD"]:=0;
+
+
+let layers_in_out['DHN_DEEP_GEO','RES_GEO'] := -1 ; # NA
+let layers_in_out['DHN_DEEP_GEO','HEAT_LOW_T_DHN'] := 1 ; # NA
+let ref_size['DHN_DEEP_GEO'] := 0.023 ; # NA
+let c_inv['DHN_DEEP_GEO'] := 1620.13 ; # NA
+let c_maint['DHN_DEEP_GEO'] := 60.12 ; # NA
+let gwp_constr['DHN_DEEP_GEO'] := 808.76 ; # NA
+let lifetime['DHN_DEEP_GEO'] := 30 ; # NA
+let c_p['DHN_DEEP_GEO'] := 0.85 ; # NA
+let trl['DHN_DEEP_GEO'] := 9 ; # NA
+let fmin_perc['DHN_DEEP_GEO'] := 0 ; # 
+let fmax_perc['DHN_DEEP_GEO'] := 1 ; # 
+let f_min['DHN_DEEP_GEO'] := 0 ; # 
+let f_max['DHN_DEEP_GEO'] := 30 ; # 
+
+
+let layers_in_out['DHN_HP_ELEC','ELECTRICITY_MV'] := -0.25 ; # NA
+let layers_in_out['DHN_HP_ELEC','HEAT_LOW_T_DHN'] := 1 ; # NA
+let ref_size['DHN_HP_ELEC'] := 0.001 ; # NA
+let c_inv['DHN_HP_ELEC'] := 368.17 ; # NA
+let c_maint['DHN_HP_ELEC'] := 12.81 ; # NA
+let gwp_constr['DHN_HP_ELEC'] := 174.79 ; # NA
+let lifetime['DHN_HP_ELEC'] := 25 ; # NA
+let c_p['DHN_HP_ELEC'] := 0.95 ; # NA
+let trl['DHN_HP_ELEC'] := 9 ; # NA
+
+
+let ref_size['DHN'] := 1e-04 ; # NA
+let c_inv['DHN'] := 881.96 ; # NA
+let c_maint['DHN'] := 0 ; # NA
+let gwp_constr['DHN'] := 0 ; # NA
+let lifetime['DHN'] := 60 ; # NA
+let c_p['DHN'] := 1 ; # NA
+let trl['DHN'] := 9 ; # NA
+
+
+let layers_in_out['DIRECT_USAGE','ELECTRICITY_EHV'] := -0.119 ; # NA
+let layers_in_out['DIRECT_USAGE','CO2_C'] := -1 ; # NA
+let ref_size['DIRECT_USAGE'] := 1e-04 ; # NA
+let c_inv['DIRECT_USAGE'] := 0 ; # NA
+let c_maint['DIRECT_USAGE'] := 0 ; # NA
+let gwp_constr['DIRECT_USAGE'] := 0 ; # NA
+let lifetime['DIRECT_USAGE'] := 25 ; # NA
+let c_p['DIRECT_USAGE'] := 1 ; # NA
+let trl['DIRECT_USAGE'] := 9 ; # NA
+let fmin_perc['DIRECT_USAGE'] := 0 ; # 
+let fmax_perc['DIRECT_USAGE'] := 1 ; # 
+let f_min['DIRECT_USAGE'] := 0 ; # 
+let f_max['DIRECT_USAGE'] := 0 ; # 
+
+
+
+let layers_in_out['DOGR','ELECTRICITY_MV'] := -1e-04 ; # NA
+let layers_in_out['DOGR','CO2_E'] := 0.05 ; # NA
+let layers_in_out['DOGR','CO2_C'] := -1 ; # NA
+let layers_in_out['DOGR','CO2_S'] := 0.95 ; # NA
+let ref_size['DOGR'] := 1e-04 ; # NA
+let c_inv['DOGR'] := 0.0025 ; # NA
+let c_maint['DOGR'] := 0 ; # NA
+let gwp_constr['DOGR'] := 0 ; # NA
+let lifetime['DOGR'] := 25 ; # NA
+let c_p['DOGR'] := 0.85 ; # NA
+let trl['DOGR'] := 7 ; # NA
+let fmin_perc['DOGR'] := 0 ; # 
+let fmax_perc['DOGR'] := 1 ; # 
+let f_min['DOGR'] := 0 ; # 
+let f_max['DOGR'] := 0 ; # 
+
+
+let ref_size['EFFICIENCY'] := 0.001 ; # NA
+let c_inv['EFFICIENCY'] := 1856 ; # NA
+let c_maint['EFFICIENCY'] := 0 ; # NA
+let gwp_constr['EFFICIENCY'] := 0 ; # NA
+let lifetime['EFFICIENCY'] := 1 ; # NA
+let c_p['EFFICIENCY'] := 1 ; # NA
+let trl['EFFICIENCY'] := 9 ; # NA
+let fmin_perc['EFFICIENCY'] := 0 ; # 
+let fmax_perc['EFFICIENCY'] := 1 ; # 
+let f_min['EFFICIENCY'] := 0 ; # 
+let f_max['EFFICIENCY'] := 20 ; # 
+
+
+let layers_in_out['EOR','ELECTRICITY_MV'] := -1e-04 ; # NA
+let layers_in_out['EOR','CO2_E'] := 0.05 ; # NA
+let layers_in_out['EOR','CO2_C'] := -1 ; # NA
+let layers_in_out['EOR','CO2_S'] := 0.95 ; # NA
+let ref_size['EOR'] := 1e-04 ; # NA
+let c_inv['EOR'] := 0.0025 ; # NA
+let c_maint['EOR'] := 0 ; # NA
+let gwp_constr['EOR'] := 0 ; # NA
+let lifetime['EOR'] := 25 ; # NA
+let c_p['EOR'] := 0.85 ; # NA
+let trl['EOR'] := 7 ; # NA
+let fmin_perc['EOR'] := 0 ; # 
+let fmax_perc['EOR'] := 1 ; # 
+let f_min['EOR'] := 0 ; # 
+let f_max['EOR'] := 0 ; # 
+
+
+let layers_in_out['ETHANOL_TO_JETFUELS','JETFUEL'] := 1 ; # GWh
+let layers_in_out['ETHANOL_TO_JETFUELS','ETHANOL'] := -1.754385965 ; # kt
+let layers_in_out['ETHANOL_TO_JETFUELS','CO2_A'] := 0.192496229 ; # kt
+let ref_size['ETHANOL_TO_JETFUELS'] := 0.144 ; # GW
+let c_inv['ETHANOL_TO_JETFUELS'] := 971.64 ; # MCHF/GW
+let c_maint['ETHANOL_TO_JETFUELS'] := 48.6 ; # MCHF/GW
+let gwp_constr['ETHANOL_TO_JETFUELS'] := 0 ; # 
+let lifetime['ETHANOL_TO_JETFUELS'] := 20 ; # 
+let c_p['ETHANOL_TO_JETFUELS'] := 1 ; # 
+let trl['ETHANOL_TO_JETFUELS'] := 4 ; # 
+
+
+let layers_in_out['FT','ELECTRICITY_MV'] := -0.0326945 ; # GWh
+let layers_in_out['FT','WOOD'] := -2.2547914 ; # GW
+let layers_in_out['FT','DIESEL'] := 1 ; # GW
+let layers_in_out['FT','HEAT_LOW_T_DHN'] := 0.3945885 ; # GW
+let layers_in_out['FT','CO2_A'] := 0.61469179 ; # kt/h
+let ref_size['FT'] := 0.001 ; # 
+let c_inv['FT'] := 1955 ; # MCHF/GW
+let c_maint['FT'] := 35.81 ; # MCHF/GW
+let gwp_constr['FT'] := 0 ; # 
+let lifetime['FT'] := 15 ; # 
+let c_p['FT'] := 0.86 ; # 
+let trl['FT'] := 7 ; # 
+let fmin_perc['FT'] := 0 ; # 
+let fmax_perc['FT'] := 1 ; # 
+let f_min['FT'] := 0 ; # 
+let f_max['FT'] := 20 ; # 
+
+
+let layers_in_out['GASIFICATION_H2','H2_MP'] := 1 ; # GWh
+let layers_in_out['GASIFICATION_H2','HEAT_HIGH_T'] := 0.288927336 ; # NA
+let layers_in_out['GASIFICATION_H2','WOOD'] := -1.923076923 ; # GWh
+let layers_in_out['GASIFICATION_H2','CO2_A'] := 0.746606335 ; # kt
+let ref_size['GASIFICATION_H2'] := 0.05 ; # 
+let c_inv['GASIFICATION_H2'] := 1427.8 ; # MCHF/GW
+let c_maint['GASIFICATION_H2'] := 71.39 ; # MCHF/GW
+let gwp_constr['GASIFICATION_H2'] := 0 ; # 
+let lifetime['GASIFICATION_H2'] := 20 ; # gwh kt   mwh t
+let c_p['GASIFICATION_H2'] := 1 ; # 
+let trl['GASIFICATION_H2'] := 7 ; # 
+let fmin_perc['GASIFICATION_H2'] := 0 ; # 
+let fmax_perc['GASIFICATION_H2'] := 1 ; # 
+let f_min['GASIFICATION_H2'] := 0 ; # 
+let f_max['GASIFICATION_H2'] := 20 ; #
+
+
+let layers_in_out['GASIFICATION_SNG','SNG'] := 1 ; # NA
+let layers_in_out['GASIFICATION_SNG','WOOD'] := -1.3514 ; # NA
+let layers_in_out['GASIFICATION_SNG','HEAT_HIGH_T'] := 0.1217 ; # NA
+let layers_in_out['GASIFICATION_SNG','CO2_A'] := 0.326661 ; # NA
+let ref_size['GASIFICATION_SNG'] := 0 ; # NA
+let c_inv['GASIFICATION_SNG'] := 2930.11 ; # NA
+let c_maint['GASIFICATION_SNG'] := 149.44 ; # NA
+let gwp_constr['GASIFICATION_SNG'] := 0 ; # NA
+let lifetime['GASIFICATION_SNG'] := 25 ; # NA
+let c_p['GASIFICATION_SNG'] := 0.85 ; # NA
+let trl['GASIFICATION_SNG'] := 8 ; # NA
+let fmin_perc['GASIFICATION_SNG'] := 0 ; # 
+let fmax_perc['GASIFICATION_SNG'] := 1 ; # 
+let f_min['GASIFICATION_SNG'] := 0 ; # 
+let f_max['GASIFICATION_SNG'] := 20 ; # 
+
+
+
+
+let layers_in_out['GEOTHERMAL','ELECTRICITY_MV'] := 1 ; # NA
+let layers_in_out['GEOTHERMAL','RES_GEO'] := -1 ; # NA
+let ref_size['GEOTHERMAL'] := 0.008 ; # NA
+let c_inv['GEOTHERMAL'] := 11464.13 ; # NA
+let c_maint['GEOTHERMAL'] := 465.04 ; # NA
+let gwp_constr['GEOTHERMAL'] := 24929.09 ; # NA
+let lifetime['GEOTHERMAL'] := 30 ; # NA
+let c_p['GEOTHERMAL'] := 0.86 ; # NA
+let trl['GEOTHERMAL'] := 9 ; # NA
+let fmin_perc['GEOTHERMAL'] := 0 ; # 
+#let fmax_perc['GEOTHERMAL'] := 0.03 ; # 
+let f_min['GEOTHERMAL'] := 0 ; # 
+let f_max['GEOTHERMAL'] := 20 ; # 
+let fmax_perc['GEOTHERMAL'] := 1 ; # 0.03
+let out_max['GEOTHERMAL']:= 4400;
+
+
+let ref_size['GRID'] := 1e-04 ; # NA
+let c_inv['GRID'] := 61100 ; # NA
+let c_maint['GRID'] := 0 ; # NA
+let gwp_constr['GRID'] := 0 ; # NA
+let lifetime['GRID'] := 80 ; # NA
+let c_p['GRID'] := 1 ; # NA
+let trl['GRID'] := 9 ; # NA
+let fmin_perc['GRID'] := 0 ; # 
+let fmax_perc['GRID'] := 1 ; # 
+let f_min['GRID'] := 0 ; # 
+let f_max['GRID'] := 20 ; # 
+
+
+let layers_in_out['HT_LT','HEAT_HIGH_T'] := -1 ; # NA
+let layers_in_out['HT_LT','HEAT_LOW_T_DHN'] := 1 ; # NA
+let c_inv['HT_LT']:=80.64;
+let c_inv['HT_LT_DEC']:=80.64;
+let layers_in_out['HT_LT_DEC','HEAT_HIGH_T'] := -1 ; # NA
+let layers_in_out['HT_LT_DEC','HEAT_LOW_T_DECEN'] := 1 ; # NA
+let layers_in_out['HYDRO_DAM','ELECTRICITY_HV'] := 1 ; # -
+let layers_in_out['HYDRO_DAM','RES_HYDRO'] := -1 ; # -
+
+let ref_size['HYDRO_DAM'] := 8.08 ; # GW
+let c_inv['HYDRO_DAM'] := 4828.39 ; # MCHF/GW
+let c_maint['HYDRO_DAM'] := 24.14 ; # MCHF/GW
+let gwp_constr['HYDRO_DAM'] := 1692.88 ; # ktCO2-eq./GW
+let lifetime['HYDRO_DAM'] := 40 ; # y
+let c_p['HYDRO_DAM'] := 1 ; # -
+let trl['HYDRO_DAM'] := 9 ; # -
+let fmin_perc['HYDRO_DAM'] := 0 ; # 
+let fmax_perc['HYDRO_DAM'] := 1 ; # 
+let f_min['HYDRO_DAM'] := 8.08 ; # 
+let f_max['HYDRO_DAM'] := 8.08 ; # 
+let c_p_t['HYDRO_DAM',1] := 0.25;
+let c_p_t['HYDRO_DAM',2] := 0.2;
+let c_p_t['HYDRO_DAM',3] := 0.3;
+let c_p_t['HYDRO_DAM',4] := 0.6;
+let c_p_t['HYDRO_DAM',5] := 0.9;
+let c_p_t['HYDRO_DAM',6] := 0.95;
+let c_p_t['HYDRO_DAM',7] := 0.9;
+let c_p_t['HYDRO_DAM',8] := 0.8;
+let c_p_t['HYDRO_DAM',9] := 0.6;
+let c_p_t['HYDRO_DAM',10] := 0.4;
+let c_p_t['HYDRO_DAM',11] := 0.3;
+let c_p_t['HYDRO_DAM',12] := 0.25;
+
+/*
+let c_p_t['HYDRO_DAM',1] := 0.251 ; # 
+let c_p_t['HYDRO_DAM',2] := 0.253 ; # 
+let c_p_t['HYDRO_DAM',3] := 0.188 ; # 
+let c_p_t['HYDRO_DAM',4] := 0.16 ; # 
+let c_p_t['HYDRO_DAM',5] := 0.212 ; # 
+let c_p_t['HYDRO_DAM',6] := 0.279 ; # 
+let c_p_t['HYDRO_DAM',7] := 0.268 ; # 
+let c_p_t['HYDRO_DAM',8] := 0.259 ; # 
+let c_p_t['HYDRO_DAM',9] := 0.288 ; # 
+let c_p_t['HYDRO_DAM',10] := 0.212 ; # 
+let c_p_t['HYDRO_DAM',11] := 0.217 ; # 
+let c_p_t['HYDRO_DAM',12] := 0.226 ; # 
+*/
+#changing the hydro profile to have some variation between summer and winter
+
+
+let layers_in_out['HYDRO_GAS_CHP','ELECTRICITY_MV'] := 1 ; # GWh
+let layers_in_out['HYDRO_GAS_CHP','HEAT_HIGH_T'] := 1.318897638 ; # GWh
+let layers_in_out['HYDRO_GAS_CHP','WET_BIOMASS'] := -3.937007874 ; # GWh
+let layers_in_out['HYDRO_GAS_CHP','CO2_A'] := 1.480584164 ; # kt
+let ref_size['HYDRO_GAS_CHP'] := 0.0036 ; # GW
+let c_inv['HYDRO_GAS_CHP'] := 6390 ; # MCHF/GW
+let c_maint['HYDRO_GAS_CHP'] := 319.5 ; # MCHF/GW
+let gwp_constr['HYDRO_GAS_CHP'] := 0 ; # 
+let lifetime['HYDRO_GAS_CHP'] := 15 ; # 
+let c_p['HYDRO_GAS_CHP'] := 1 ; # 
+let trl['HYDRO_GAS_CHP'] := 5 ; # 
+let f_max["HYDRO_GAS_CHP"]:=20;
+
+
+let layers_in_out['HYDRO_GAS','ELECTRICITY_MV'] := 0.04 ; # NA
+let layers_in_out['HYDRO_GAS','SNG'] := 1 ; # NA
+let layers_in_out['HYDRO_GAS','WET_BIOMASS'] := -2.36 ; # NA
+let layers_in_out['HYDRO_GAS','CO2_A'] := 0.689521 ; # NA
+let ref_size['HYDRO_GAS'] := 0.001 ; # NA
+let c_inv['HYDRO_GAS'] := 1700 ; # NA
+let c_maint['HYDRO_GAS'] := 118.8 ; # NA
+let gwp_constr['HYDRO_GAS'] := 0 ; # NA
+let lifetime['HYDRO_GAS'] := 15 ; # NA
+let c_p['HYDRO_GAS'] := 1 ; # NA
+let trl['HYDRO_GAS'] := 5 ; # NA
+let fmin_perc['HYDRO_GAS'] := 0 ; # 
+let fmax_perc['HYDRO_GAS'] := 1 ; # 
+let f_min['HYDRO_GAS'] := 0 ; # 
+let f_max['HYDRO_GAS'] := 20 ; # 
+
+
+let layers_in_out['HYDRO_RIVER','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['HYDRO_RIVER','RES_HYDRO'] := -1 ; # NA
+let ref_size['HYDRO_RIVER'] := 1e-04 ; # NA
+let c_inv['HYDRO_RIVER'] := 5387.47 ; # NA
+let c_maint['HYDRO_RIVER'] := 53.87 ; # NA
+let gwp_constr['HYDRO_RIVER'] := 1262.82 ; # NA
+let lifetime['HYDRO_RIVER'] := 40 ; # NA
+let c_p['HYDRO_RIVER'] := 1 ; # NA
+let trl['HYDRO_RIVER'] := 9 ; # NA
+let fmin_perc['HYDRO_RIVER'] := 0 ; # 
+let fmax_perc['HYDRO_RIVER'] := 1 ; # 
+let f_min['HYDRO_RIVER'] := 3.8 ; # 
+let f_max['HYDRO_RIVER'] := 3.8 ; # 
+let c_p_t['HYDRO_RIVER',1] := 0.302 ; # 
+let c_p_t['HYDRO_RIVER',2] := 0.265 ; # 
+let c_p_t['HYDRO_RIVER',3] := 0.308 ; # 
+let c_p_t['HYDRO_RIVER',4] := 0.436 ; # 
+let c_p_t['HYDRO_RIVER',5] := 0.622 ; # 
+let c_p_t['HYDRO_RIVER',6] := 0.766 ; # 
+let c_p_t['HYDRO_RIVER',7] := 0.77 ; # 
+let c_p_t['HYDRO_RIVER',8] := 0.713 ; # 
+let c_p_t['HYDRO_RIVER',9] := 0.548 ; # 
+let c_p_t['HYDRO_RIVER',10] := 0.376 ; # 
+let c_p_t['HYDRO_RIVER',11] := 0.348 ; # 
+let c_p_t['HYDRO_RIVER',12] := 0.342 ; # 
+
+
+#################################
+#################################
+#################################
+# HEAT HIGH T technologies
+#################################
+#################################
+#################################
+
+param f_max_heat_high_tech default 0;
+
+let layers_in_out['IND_BOILER_COAL','COAL'] := -1.2195 ; # NA
+let layers_in_out['IND_BOILER_COAL','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_BOILER_COAL','CO2_A'] := 0.388558 ; # NA
+let ref_size['IND_BOILER_COAL'] := 0.001 ; # NA
+let c_inv['IND_BOILER_COAL'] := 123 ; # NA
+let c_maint['IND_BOILER_COAL'] := 2.46 ; # NA
+let gwp_constr['IND_BOILER_COAL'] := 48.18 ; # NA
+let lifetime['IND_BOILER_COAL'] := 17 ; # NA
+let c_p['IND_BOILER_COAL'] := 0.9 ; # NA
+let trl['IND_BOILER_COAL'] := 9 ; # NA
+let fmin_perc['IND_BOILER_COAL'] := 0 ; # 
+let fmax_perc['IND_BOILER_COAL'] := 1 ; # 
+let f_min['IND_BOILER_COAL'] := 0 ; # 
+let f_max['IND_BOILER_COAL'] :=  0.1*f_max_heat_high_tech; # 30
+
+
+let layers_in_out['IND_BOILER_GAS','NG_MP'] := -1.0204 ; # NA
+let layers_in_out['IND_BOILER_GAS','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_BOILER_GAS','CO2_A'] := 0.202039 ; # NA
+let ref_size['IND_BOILER_GAS'] := 0.01 ; # NA
+let c_inv['IND_BOILER_GAS'] := 62.89 ; # NA
+let c_maint['IND_BOILER_GAS'] := 1.26 ; # NA
+let gwp_constr['IND_BOILER_GAS'] := 12.32 ; # NA
+let lifetime['IND_BOILER_GAS'] := 17 ; # NA
+let c_p['IND_BOILER_GAS'] := 0.95 ; # NA
+let trl['IND_BOILER_GAS'] := 9 ; # NA
+let fmin_perc['IND_BOILER_GAS'] := 0 ; # 
+let fmax_perc['IND_BOILER_GAS'] := 1 ; # 
+let f_min['IND_BOILER_GAS'] := 0 ; # 
+let f_max['IND_BOILER_GAS'] := 0.1*f_max_heat_high_tech; #  20
+
+
+
+let layers_in_out['IND_BOILER_OIL','LFO'] := -1.1461 ; # NA
+let layers_in_out['IND_BOILER_OIL','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_BOILER_OIL','CO2_A'] := 0.308085 ; # NA
+let ref_size['IND_BOILER_OIL'] := 0.01 ; # NA
+let c_inv['IND_BOILER_OIL'] := 58.58 ; # NA
+let c_maint['IND_BOILER_OIL'] := 1.26 ; # NA
+let gwp_constr['IND_BOILER_OIL'] := 12.32 ; # NA
+let lifetime['IND_BOILER_OIL'] := 17 ; # NA
+let c_p['IND_BOILER_OIL'] := 0.95 ; # NA
+let trl['IND_BOILER_OIL'] := 9 ; # NA
+let fmin_perc['IND_BOILER_OIL'] := 0 ; # 
+let fmax_perc['IND_BOILER_OIL'] := 1 ; # 
+let f_min['IND_BOILER_OIL'] := 0 ; # 
+let f_max['IND_BOILER_OIL'] :=  0.1*f_max_heat_high_tech; # 30
+
+
+let layers_in_out['IND_BOILER_WASTE','WASTE'] := -1.2195 ; # NA
+let layers_in_out['IND_BOILER_WASTE','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_BOILER_WASTE','CO2_A'] := 0.66*0.574813011 ; # NA
+let ref_size['IND_BOILER_WASTE'] := 0.001 ; # NA
+let c_inv['IND_BOILER_WASTE'] := 123 ; # NA
+let c_maint['IND_BOILER_WASTE'] := 2.46 ; # NA
+let gwp_constr['IND_BOILER_WASTE'] := 28.87 ; # NA
+let lifetime['IND_BOILER_WASTE'] := 17 ; # NA
+let c_p['IND_BOILER_WASTE'] := 0.9 ; # NA
+let trl['IND_BOILER_WASTE'] := 9 ; # NA
+let fmin_perc['IND_BOILER_WASTE'] := 0 ; # 
+let fmax_perc['IND_BOILER_WASTE'] := 0.1 ; # 
+let f_min['IND_BOILER_WASTE'] := 0 ; # 
+let f_max['IND_BOILER_WASTE'] := 0.1*f_max_heat_high_tech; # 20
+
+
+let layers_in_out['IND_BOILER_WOOD','WOOD'] := -1.1568 ; # NA
+let layers_in_out['IND_BOILER_WOOD','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_BOILER_WOOD','CO2_A'] := 0.449111 ; # NA
+let ref_size['IND_BOILER_WOOD'] := 0.01 ; # NA
+let c_inv['IND_BOILER_WOOD'] := 123 ; # NA
+let c_maint['IND_BOILER_WOOD'] := 2.46 ; # NA
+let gwp_constr['IND_BOILER_WOOD'] := 28.87 ; # NA
+let lifetime['IND_BOILER_WOOD'] := 17 ; # NA
+let c_p['IND_BOILER_WOOD'] := 0.9 ; # NA
+let trl['IND_BOILER_WOOD'] := 9 ; # NA
+let fmin_perc['IND_BOILER_WOOD'] := 0 ; # 
+let fmax_perc['IND_BOILER_WOOD'] := 0.1 ; # 
+let f_min['IND_BOILER_WOOD'] := 0 ; # 
+let f_max['IND_BOILER_WOOD'] := 0.1*f_max_heat_high_tech; # 
+
+
+let layers_in_out['IND_COGEN_GAS','ELECTRICITY_HV'] := 0.9565 ; # NA
+let layers_in_out['IND_COGEN_GAS','NG_MP'] := -2.1739 ; # NA
+let layers_in_out['IND_COGEN_GAS','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_COGEN_GAS','CO2_A'] := 0.430432 ; # NA
+let ref_size['IND_COGEN_GAS'] := 0.02 ; # NA
+let c_inv['IND_COGEN_GAS'] := 1503.64 ; # NA
+let c_maint['IND_COGEN_GAS'] := 98.9 ; # NA
+let gwp_constr['IND_COGEN_GAS'] := 1024.32 ; # NA
+let lifetime['IND_COGEN_GAS'] := 25 ; # NA
+let c_p['IND_COGEN_GAS'] := 0.85 ; # NA
+let trl['IND_COGEN_GAS'] := 9 ; # NA
+let fmin_perc['IND_COGEN_GAS'] := 0 ; # 
+let fmax_perc['IND_COGEN_GAS'] := 1 ; # 
+let f_min['IND_COGEN_GAS'] := 0 ; # 
+let f_max['IND_COGEN_GAS'] :=  0.1*f_max_heat_high_tech; # 100
+
+let layers_in_out['IND_COGEN_WASTE','ELECTRICITY_HV'] := 0.4444 ; # NA
+let layers_in_out['IND_COGEN_WASTE','WASTE'] := -2.2222 ; # NA
+let layers_in_out['IND_COGEN_WASTE','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_COGEN_WASTE','CO2_A'] := 1.202667*0.574813011 ; # NA
+let ref_size['IND_COGEN_WASTE'] := 0.02 ; # NA
+let c_inv['IND_COGEN_WASTE'] := 3126.67 ; # NA
+let c_maint['IND_COGEN_WASTE'] := 118.88 ; # NA
+let gwp_constr['IND_COGEN_WASTE'] := 647.82 ; # NA
+let lifetime['IND_COGEN_WASTE'] := 25 ; # NA
+let c_p['IND_COGEN_WASTE'] := 0.85 ; # NA
+let trl['IND_COGEN_WASTE'] := 9 ; # NA
+let fmin_perc['IND_COGEN_WASTE'] := 0 ; # 
+let fmax_perc['IND_COGEN_WASTE'] := 1 ; # 
+let f_min['IND_COGEN_WASTE'] := 0 ; # 
+let f_max['IND_COGEN_WASTE'] :=  0.1*f_max_heat_high_tech; # 20
+
+let layers_in_out['IND_COGEN_WOOD','ELECTRICITY_HV'] := 0.3396 ; # NA
+let layers_in_out['IND_COGEN_WOOD','WOOD'] := -1.8868 ; # NA
+let layers_in_out['IND_COGEN_WOOD','HEAT_HIGH_T'] := 1 ; # NA
+let layers_in_out['IND_COGEN_WOOD','CO2_A'] := 0.732522 ; # NA
+let ref_size['IND_COGEN_WOOD'] := 0.02 ; # NA
+let c_inv['IND_COGEN_WOOD'] := 1154.18 ; # NA
+let c_maint['IND_COGEN_WOOD'] := 43.24 ; # NA
+let gwp_constr['IND_COGEN_WOOD'] := 165.33 ; # NA
+let lifetime['IND_COGEN_WOOD'] := 25 ; # NA
+let c_p['IND_COGEN_WOOD'] := 0.85 ; # NA
+let trl['IND_COGEN_WOOD'] := 9 ; # NA
+let fmin_perc['IND_COGEN_WOOD'] := 0 ; # 
+let fmax_perc['IND_COGEN_WOOD'] := 1 ; # 
+let f_min['IND_COGEN_WOOD'] := 0 ; # 
+let f_max['IND_COGEN_WOOD'] := 0.1*f_max_heat_high_tech; # 100
+
+let layers_in_out['IND_DIRECT_ELEC','ELECTRICITY_HV'] := -1 ; # NA
+let layers_in_out['IND_DIRECT_ELEC','HEAT_HIGH_T'] := 1 ; # NA
+let ref_size['IND_DIRECT_ELEC'] := 1e-04 ; # NA
+let c_inv['IND_DIRECT_ELEC'] := 354.91 ; # NA
+let c_maint['IND_DIRECT_ELEC'] := 1.61 ; # NA
+let gwp_constr['IND_DIRECT_ELEC'] := 1.47 ; # NA
+let lifetime['IND_DIRECT_ELEC'] := 15 ; # NA
+let c_p['IND_DIRECT_ELEC'] := 0.95 ; # NA
+let trl['IND_DIRECT_ELEC'] := 9 ; # NA
+let fmin_perc['IND_DIRECT_ELEC'] := 0 ; # 
+let fmax_perc['IND_DIRECT_ELEC'] := 1 ; # 
+let f_min['IND_DIRECT_ELEC'] := 0 ; # 
+let f_max['IND_DIRECT_ELEC'] := 0.1*f_max_heat_high_tech; # 20
+
+
+let layers_in_out['IND_HP_ELEC','ELECTRICITY_MV'] := -0.2 ; # GWh 
+let layers_in_out['IND_HP_ELEC','HEAT_HIGH_T'] := 1 ; # GWh
+let ref_size['IND_HP_ELEC'] := 0.001 ; # GW
+let c_inv['IND_HP_ELEC'] := 368.17 ; # MCHF/GW
+let c_maint['IND_HP_ELEC'] := 12.81 ; # MCHF/GW
+let gwp_constr['IND_HP_ELEC'] := 174.79 ; # ktCO2-eq./GW
+let lifetime['IND_HP_ELEC'] := 25 ; # 
+let c_p['IND_HP_ELEC'] := 0.95 ; # 
+let trl['IND_HP_ELEC'] := 9 ; # 
+let fmin_perc['IND_HP_ELEC'] := 0 ; # 
+let fmax_perc['IND_HP_ELEC'] := 0.47 ; # 
+let f_min['IND_HP_ELEC'] := 0 ; # 
+let f_max['IND_HP_ELEC'] := 0.1*f_max_heat_high_tech; # 30
+
+
+########################
+########################
+########################
+
+
+
+let layers_in_out['LT_DEC_WH','HEAT_WASTE'] := 1 ; # GW
+let layers_in_out['LT_DEC_WH','HEAT_LOW_T_DECEN'] := -1 ; # GW
+let c_inv["LT_DEC_WH"]:= 100000;
+let trl['LT_DEC_WH'] := 9 ; # 
+
+
+let layers_in_out['LT_DHN_WH','HEAT_WASTE'] := 1 ; # GW
+let layers_in_out['LT_DHN_WH','HEAT_LOW_T_DHN'] := -1 ; # GW
+let c_inv["LT_DHN_WH"]:= 100000;
+let trl['LT_DHN_WH'] := 9 ; # 
+
+
+let layers_in_out['METHANATION','SNG'] := 1 ; # 
+let layers_in_out['METHANATION','H2_MP'] := -1.2 ; # 
+let layers_in_out['METHANATION','CO2_C'] := -0.198 ; # 
+let ref_size['METHANATION'] := 0.001 ; # GW
+let c_inv['METHANATION'] := 280 ; # MCHF/GW
+let c_maint['METHANATION'] := 0.21 ; # MCHF/GW
+let gwp_constr['METHANATION'] := 0.21 ; # ktCO2-eq.
+let lifetime['METHANATION'] := 30 ; # y
+let c_p['METHANATION'] := 0.86 ; # -
+let trl['METHANATION'] := 4 ; # -METHANA
+let fmin_perc['METHANATION'] := 0 ; # 
+let fmax_perc['METHANATION'] := 1 ; # 
+let f_min['METHANATION'] := 0 ; # 
+let f_max['METHANATION'] := 20 ; # 
+
+
+let layers_in_out['METHANE_TO_METHANOL','NG_MP'] := -1.529051988 ; # GWh
+let layers_in_out['METHANE_TO_METHANOL','METHANOL'] := 1 ; # GWh
+let layers_in_out['METHANE_TO_METHANOL','CO2_A'] := 0.054383 ; # kt
+let ref_size['METHANE_TO_METHANOL'] := 1.16 ; # 
+let c_inv['METHANE_TO_METHANOL'] := 1023.67 ; # MCHF/GW
+let c_maint['METHANE_TO_METHANOL'] := 51.18 ; # MCHF/GW
+let gwp_constr['METHANE_TO_METHANOL'] := 0 ; # 
+let lifetime['METHANE_TO_METHANOL'] := 20 ; # 
+let c_p['METHANE_TO_METHANOL'] := 1 ; # 
+let trl['METHANE_TO_METHANOL'] := 7 ; # 
+
+
+let layers_in_out['METHANOL_CARBONYLATION','METHANOL'] := -2.066 ; # 
+let layers_in_out['METHANOL_CARBONYLATION','ACETIC_ACID'] := 1 ; # 
+let layers_in_out['METHANOL_CARBONYLATION','CO2_A'] := 0.1503 ; # 
+let ref_size['METHANOL_CARBONYLATION'] := 0.005 ; # GW
+let c_inv['METHANOL_CARBONYLATION'] := 3034.39 ; # MCHF/GW
+let c_maint['METHANOL_CARBONYLATION'] := 151.7 ; # MCHF/GW
+let gwp_constr['METHANOL_CARBONYLATION'] := 0 ; # ktCO2-eq.
+let lifetime['METHANOL_CARBONYLATION'] := 25 ; # y
+let c_p['METHANOL_CARBONYLATION'] := 0.86 ; # -
+let trl['METHANOL_CARBONYLATION'] := 9 ; # -
+
+
+let layers_in_out['METHANOL_FT','NG_MP'] := -1.1904762 ; # 
+let layers_in_out['METHANOL_FT','METHANOL'] := 1 ; # 
+let layers_in_out['METHANOL_FT','CO2_C'] := -0.012655 ; # 
+let ref_size['METHANOL_FT'] := 0.17 ; # 
+let c_inv['METHANOL_FT'] := 971.64 ; # MCHF
+let c_maint['METHANOL_FT'] := 48.6 ; # 
+let gwp_constr['METHANOL_FT'] := 0.21 ; # 
+let lifetime['METHANOL_FT'] := 20 ; # 
+let c_p['METHANOL_FT'] := 0.86 ; # 
+let trl['METHANOL_FT'] := 6 ; # 
+let fmin_perc['METHANOL_FT'] := 0 ; # 
+let fmax_perc['METHANOL_FT'] := 1 ; # 
+let f_min['METHANOL_FT'] := 0 ; # 
+let f_max['METHANOL_FT'] := 10 ; # 
+
+
+let layers_in_out['METHANOL_TO_AROMATICS','METHANOL'] := -74.074 ; # 
+let layers_in_out['METHANOL_TO_AROMATICS','BENZENE'] := 1 ; # 
+let layers_in_out['METHANOL_TO_AROMATICS','XYLENE'] := 10.37 ; # 
+let layers_in_out['METHANOL_TO_AROMATICS','TOLUENE'] := 6.2963 ; # 
+let layers_in_out['METHANOL_TO_AROMATICS','CO2_A'] := 13.1861 ; # 
+let ref_size['METHANOL_TO_AROMATICS'] := 0.17 ; # 
+let c_inv['METHANOL_TO_AROMATICS'] := 815 ; # MCHF
+let c_maint['METHANOL_TO_AROMATICS'] := 40.75 ; # 
+let gwp_constr['METHANOL_TO_AROMATICS'] := 0 ; # 
+let lifetime['METHANOL_TO_AROMATICS'] := 20 ; # 
+let c_p['METHANOL_TO_AROMATICS'] := 0.86 ; # 
+let trl['METHANOL_TO_AROMATICS'] := 8 ; # 
+
+
+let layers_in_out['METHANOL_TO_OLEFINS','METHANOL'] := -3.0769 ; # NA
+let layers_in_out['METHANOL_TO_OLEFINS','PROPYLENE'] := 1.7477 ; # NA
+let layers_in_out['METHANOL_TO_OLEFINS','ETHYLENE'] := 1 ; # NA
+let layers_in_out['METHANOL_TO_OLEFINS','CO2_A'] := 0.9272 ; # NA
+let ref_size['METHANOL_TO_OLEFINS'] := 0.88 ; # NA
+let c_inv['METHANOL_TO_OLEFINS'] := 1570 ; # NA
+let c_maint['METHANOL_TO_OLEFINS'] := 78.5 ; # NA
+let gwp_constr['METHANOL_TO_OLEFINS'] := 0 ; # NA
+let lifetime['METHANOL_TO_OLEFINS'] := 25 ; # NA
+let c_p['METHANOL_TO_OLEFINS'] := 0.86 ; # NA
+let trl['METHANOL_TO_OLEFINS'] := 8 ; # NA
+
+let layers_in_out['MINES_STORAGE','ELECTRICITY_MV'] := -1e-04 ; # NA
+let layers_in_out['MINES_STORAGE','CO2_E'] := 0.308 ; # NA
+let layers_in_out['MINES_STORAGE','CO2_C'] := -1 ; # NA
+let layers_in_out['MINES_STORAGE','CO2_S'] := 0.692 ; # NA
+let ref_size['MINES_STORAGE'] := 1e-04 ; # NA
+let c_inv['MINES_STORAGE'] := 0.0014 ; # NA
+let c_maint['MINES_STORAGE'] := 0 ; # NA
+let gwp_constr['MINES_STORAGE'] := 0 ; # NA
+let lifetime['MINES_STORAGE'] := 25 ; # NA
+let c_p['MINES_STORAGE'] := 0.85 ; # NA
+let trl['MINES_STORAGE'] := 7 ; # NA
+let fmin_perc['MINES_STORAGE'] := 0 ; # 
+let fmax_perc['MINES_STORAGE'] := 1 ; # 
+let f_min['MINES_STORAGE'] := 0 ; # 
+let f_max['MINES_STORAGE'] := 0 ; # 
+
+
+let layers_in_out['NEW_HYDRO_DAM','ELECTRICITY_HV'] := 1 ; # NA
+let layers_in_out['NEW_HYDRO_DAM','RES_HYDRO'] := -1 ; # NA
+let ref_size['NEW_HYDRO_DAM'] := 0.001 ; # NA
+let c_inv['NEW_HYDRO_DAM'] := 3437.12 ; # NA
+let c_maint['NEW_HYDRO_DAM'] := 2.89 ; # NA
+let gwp_constr['NEW_HYDRO_DAM'] := 1692.88 ; # NA
+let lifetime['NEW_HYDRO_DAM'] := 40 ; # NA
+let c_p['NEW_HYDRO_DAM'] := 1 ; # NA
+let trl['NEW_HYDRO_DAM'] := 9 ; # NA
+let fmin_perc['NEW_HYDRO_DAM'] := 0 ; # 
+let fmax_perc['NEW_HYDRO_DAM'] := 1 ; # 
+let f_min['NEW_HYDRO_DAM'] := 0 ; # 
+let f_max['NEW_HYDRO_DAM'] := 0.44 ; # 
+let c_p_t['NEW_HYDRO_DAM',1] := 0.25;
+let c_p_t['NEW_HYDRO_DAM',2] := 0.2;
+let c_p_t['NEW_HYDRO_DAM',3] := 0.3;
+let c_p_t['NEW_HYDRO_DAM',4] := 0.6;
+let c_p_t['NEW_HYDRO_DAM',5] := 0.9;
+let c_p_t['NEW_HYDRO_DAM',6] := 0.95;
+let c_p_t['NEW_HYDRO_DAM',7] := 0.9;
+let c_p_t['NEW_HYDRO_DAM',8] := 0.8;
+let c_p_t['NEW_HYDRO_DAM',9] := 0.6;
+let c_p_t['NEW_HYDRO_DAM',10] := 0.4;
+let c_p_t['NEW_HYDRO_DAM',11] := 0.3;
+let c_p_t['NEW_HYDRO_DAM',12] := 0.25;
+
+
+/*
+let c_p_t['NEW_HYDRO_DAM',1] := 0.251 ; # 
+let c_p_t['NEW_HYDRO_DAM',2] := 0.253 ; # 
+let c_p_t['NEW_HYDRO_DAM',3] := 0.188 ; # 
+let c_p_t['NEW_HYDRO_DAM',4] := 0.16 ; # 
+let c_p_t['NEW_HYDRO_DAM',5] := 0.212 ; # 
+let c_p_t['NEW_HYDRO_DAM',6] := 0.279 ; # 
+let c_p_t['NEW_HYDRO_DAM',7] := 0.268 ; # 
+let c_p_t['NEW_HYDRO_DAM',8] := 0.259 ; # 
+let c_p_t['NEW_HYDRO_DAM',9] := 0.288 ; # 
+let c_p_t['NEW_HYDRO_DAM',10] := 0.212 ; # 
+let c_p_t['NEW_HYDRO_DAM',11] := 0.217 ; # 
+let c_p_t['NEW_HYDRO_DAM',12] := 0.226 ; # 
+*/
+
+
+
+let layers_in_out['NEW_HYDRO_RIVER','ELECTRICITY_MV'] := 1 ; # NA
+let layers_in_out['NEW_HYDRO_RIVER','RES_HYDRO'] := -1 ; # NA
+let ref_size['NEW_HYDRO_RIVER'] := 1e-04 ; # NA
+let c_inv['NEW_HYDRO_RIVER'] := 5919.19 ; # NA
+let c_maint['NEW_HYDRO_RIVER'] := 76.28 ; # NA
+let gwp_constr['NEW_HYDRO_RIVER'] := 1262.82 ; # NA
+let lifetime['NEW_HYDRO_RIVER'] := 40 ; # NA
+let c_p['NEW_HYDRO_RIVER'] := 1 ; # NA
+let trl['NEW_HYDRO_RIVER'] := 9 ; # NA
+let fmin_perc['NEW_HYDRO_RIVER'] := 0 ; # 
+let fmax_perc['NEW_HYDRO_RIVER'] := 1 ; # 
+let f_min['NEW_HYDRO_RIVER'] := 0 ; # 
+let f_max['NEW_HYDRO_RIVER'] := 0.85 ; # 
+let c_p_t['NEW_HYDRO_RIVER',1] := 0.302 ; # 
+let c_p_t['NEW_HYDRO_RIVER',2] := 0.265 ; # 
+let c_p_t['NEW_HYDRO_RIVER',3] := 0.308 ; # 
+let c_p_t['NEW_HYDRO_RIVER',4] := 0.436 ; # 
+let c_p_t['NEW_HYDRO_RIVER',5] := 0.622 ; # 
+let c_p_t['NEW_HYDRO_RIVER',6] := 0.766 ; # 
+let c_p_t['NEW_HYDRO_RIVER',7] := 0.77 ; # 
+let c_p_t['NEW_HYDRO_RIVER',8] := 0.713 ; # 
+let c_p_t['NEW_HYDRO_RIVER',9] := 0.548 ; # 
+let c_p_t['NEW_HYDRO_RIVER',10] := 0.376 ; # 
+let c_p_t['NEW_HYDRO_RIVER',11] := 0.348 ; # 
+let c_p_t['NEW_HYDRO_RIVER',12] := 0.342 ; # 
+
+
+let layers_in_out['fake_tech','ELECTRICITY_LV'] := -1 ; # NA
+let layers_in_out['fake_tech','fake'] := 1 ; # NA
+let ref_size['fake_tech'] := 1 ; # NA
+let c_inv['fake_tech'] := 1; # NA
+let c_maint['fake_tech'] := 1 ; # NA
+let gwp_constr['fake_tech'] := 1692.88 ; # NA
+let lifetime['fake_tech'] := 40 ; # NA
+let c_p['fake_tech'] := 1 ; # NA
+let trl['fake_tech'] := 9 ; # NA
+let f_min['fake_tech'] := 0;
+let f_max['fake_tech'] := 20000;
+let fmin_perc['fake_tech'] := 0;
+let fmax_perc['fake_tech'] := 1;
+let c_p_t['fake_tech',1] := 0;
+let c_p_t['fake_tech',2] := 0;
+let c_p_t['fake_tech',3] := 0;
+let c_p_t['fake_tech',4] := 0.4;
+let c_p_t['fake_tech',5] := 0.7;
+let c_p_t['fake_tech',6] := 1;
+let c_p_t['fake_tech',7] := 1;
+let c_p_t['fake_tech',8] := 1;
+let c_p_t['fake_tech',9] := 0.7;
+let c_p_t['fake_tech',10] := 0.4;
+let c_p_t['fake_tech',11] := 0;
+let c_p_t['fake_tech',12] := 0;
+
+
+
+
+
+let layers_in_out['NUCLEAR','ELECTRICITY_EHV'] := 1 ; # NA
+let layers_in_out['NUCLEAR','URANIUM'] := -2.7027 ; # NA
+let layers_in_out['NUCLEAR','CO2_A'] := 0.010541 ; # NA
+let ref_size['NUCLEAR'] := 1 ; # NA
+let c_inv['NUCLEAR'] := 14268 ; # https://doi.org/10.1016/j.apenergy.2024.123705
+let c_maint['NUCLEAR'] := 109.92 ; # NA
+let gwp_constr['NUCLEAR'] := 707.88 ; # NA
+let lifetime['NUCLEAR'] := 60 ; # NA
+let c_p['NUCLEAR'] := 0.849 ; # NA
+let trl['NUCLEAR'] := 9 ; # NA
+let fmin_perc['NUCLEAR'] := 0 ; # 
+let fmax_perc['NUCLEAR'] := 1 ; # 
+let f_min['NUCLEAR'] := 0 ; # 
+let f_max['NUCLEAR'] := 0 ; # used to be 15 here. setting it to zero since energy strategy 2050 assumes no nuclear.
+
+
+
+let layers_in_out['PEM_ELECTROLYSIS','ELECTRICITY_HV'] := -1.43 ; # NA
+let layers_in_out['PEM_ELECTROLYSIS','H2_MP'] := 1 ; # NA
+let layers_in_out['PEM_ELECTROLYSIS','HEAT_LOW_T_DECEN'] := 0.26 ; # NA
+let ref_size['PEM_ELECTROLYSIS'] := 0.001 ; # NA
+let c_inv['PEM_ELECTROLYSIS'] := 1869.6 ; # NA
+let c_maint['PEM_ELECTROLYSIS'] := 65.6 ; # NA
+let gwp_constr['PEM_ELECTROLYSIS'] := 0.21 ; # NA
+let lifetime['PEM_ELECTROLYSIS'] := 7 ; # NA
+let c_p['PEM_ELECTROLYSIS'] := 0.9 ; # NA
+let trl['PEM_ELECTROLYSIS'] := 9 ; # NA
+let fmin_perc['PEM_ELECTROLYSIS'] := 0 ; # 
+let fmax_perc['PEM_ELECTROLYSIS'] := 1 ; # 
+let f_min['PEM_ELECTROLYSIS'] := 0 ; # 
+let f_max['PEM_ELECTROLYSIS'] := 20 ; # 
+
+
+
+let layers_in_out['PYROLYSIS','ELECTRICITY_MV'] := 0.0238 ; # 
+let layers_in_out['PYROLYSIS','LFO'] := 1 ; # 
+let layers_in_out['PYROLYSIS','WOOD'] := -1.5017 ; # 
+let layers_in_out['PYROLYSIS','CO2_A'] := 0.322315 ; # 
+let ref_size['PYROLYSIS'] := 0 ; # 
+let c_inv['PYROLYSIS'] := 2574 ; # MCHF/GW
+let c_maint['PYROLYSIS'] := 71.77 ; # 
+let gwp_constr['PYROLYSIS'] := 0 ; # 
+let lifetime['PYROLYSIS'] := 25 ; # 
+let c_p['PYROLYSIS'] := 0.85 ; # 
+let trl['PYROLYSIS'] := 8 ; # 
+let fmin_perc['PYROLYSIS'] := 0 ; # 
+let fmax_perc['PYROLYSIS'] := 1 ; # 
+let f_min['PYROLYSIS'] := 0 ; # 
+let f_max['PYROLYSIS'] := 20 ; # 
+
+
+let layers_in_out['DEC_RENOVATION','HEAT_LOW_T_DECEN'] := 1 ; # GWh
+let c_inv['DEC_RENOVATION'] := 3.3952 ; # MCHF/GWh
+let lifetime['DEC_RENOVATION'] := 30 ; # 
+let fmin_perc['DEC_RENOVATION'] := 0 ; # 
+let fmax_perc['DEC_RENOVATION'] := 1 ; # 
+let f_min['DEC_RENOVATION'] := 0 ; # 
+let f_max['DEC_RENOVATION'] := 100 ; # 
+
+
+let layers_in_out['DHN_RENOVATION','HEAT_LOW_T_DHN'] := 1 ; # GWh
+let c_inv['DHN_RENOVATION'] := 3.3952 ; # MCHF/GWh
+let lifetime['DHN_RENOVATION'] := 30 ; # 
+let fmin_perc['DHN_RENOVATION'] := 0 ; # 
+let fmax_perc['DHN_RENOVATION'] := 1 ; # 
+let f_min['DHN_RENOVATION'] := 0 ; # 
+let f_max['DHN_RENOVATION'] := 100 ; # 
+
+
+let layers_in_out['SNG_NG','NG_MP'] := 1 ; # NA
+let layers_in_out['SNG_NG','SNG'] := -1 ; # NA
+let ref_size['SNG_NG'] := 0.001 ; # NA
+let c_inv['SNG_NG'] := 0.001 ; # NA
+let c_maint['SNG_NG'] := 0 ; # NA
+let gwp_constr['SNG_NG'] := 0 ; # NA
+let lifetime['SNG_NG'] := 25 ; # NA
+let c_p['SNG_NG'] := 1 ; # NA
+let trl['SNG_NG'] := 9 ; # NA
+let fmin_perc['SNG_NG'] := 0 ; # 
+let fmax_perc['SNG_NG'] := 1 ; # 
+let f_min['SNG_NG'] := 0 ; # 
+let f_max['SNG_NG'] := 1000000 ; # 
+
+
+let layers_in_out['SOEC_ELECTROLYSIS','ELECTRICITY_HV'] := -1.25 ; # NA
+let layers_in_out['SOEC_ELECTROLYSIS','H2_MP'] := 1 ; # NA
+let ref_size['SOEC_ELECTROLYSIS'] := 0.001 ; # NA
+let c_inv['SOEC_ELECTROLYSIS'] := 2500 ; # NA
+let c_maint['SOEC_ELECTROLYSIS'] := 50 ; # NA
+let gwp_constr['SOEC_ELECTROLYSIS'] := 0.21 ; # NA
+let lifetime['SOEC_ELECTROLYSIS'] := 10 ; # NA
+let c_p['SOEC_ELECTROLYSIS'] := 0.9 ; # NA
+let trl['SOEC_ELECTROLYSIS'] := 5 ; # NA
+let fmin_perc['SOEC_ELECTROLYSIS'] := 0 ; # 
+let fmax_perc['SOEC_ELECTROLYSIS'] := 1 ; # 
+let f_min['SOEC_ELECTROLYSIS'] := 0 ; # 
+let f_max['SOEC_ELECTROLYSIS'] := 20 ; # 
+
+
+
+let layers_in_out['UNMINEABLE_COAL_SEAM','ELECTRICITY_MV'] := -1e-04 ; # NA
+let layers_in_out['UNMINEABLE_COAL_SEAM','CO2_E'] := 0.05 ; # NA
+let layers_in_out['UNMINEABLE_COAL_SEAM','CO2_C'] := -1 ; # NA
+let layers_in_out['UNMINEABLE_COAL_SEAM','CO2_S'] := 0.95 ; # NA
+let ref_size['UNMINEABLE_COAL_SEAM'] := 1e-04 ; # NA
+let c_inv['UNMINEABLE_COAL_SEAM'] := 0.0025 ; # NA
+let c_maint['UNMINEABLE_COAL_SEAM'] := 0 ; # NA
+let gwp_constr['UNMINEABLE_COAL_SEAM'] := 0 ; # NA
+let lifetime['UNMINEABLE_COAL_SEAM'] := 25 ; # NA
+let c_p['UNMINEABLE_COAL_SEAM'] := 0.85 ; # NA
+let trl['UNMINEABLE_COAL_SEAM'] := 7 ; # NA
+let fmin_perc['UNMINEABLE_COAL_SEAM'] := 0 ; # 
+let fmax_perc['UNMINEABLE_COAL_SEAM'] := 1 ; # 
+let f_min['UNMINEABLE_COAL_SEAM'] := 0 ; # 
+let f_max['UNMINEABLE_COAL_SEAM'] := 0 ; # 
+
+let layers_in_out['WIND','ELECTRICITY_MV'] := 1 ; # -
+let layers_in_out['WIND','RES_WIND'] := -1 ; # -
+let ref_size['WIND'] := 0.003 ; # GW
+let c_inv['WIND'] := 1465.62 ; # MCHF/GW
+let c_maint['WIND'] := 22.9 ; # MCHF/GW
+let gwp_constr['WIND'] := 622.85 ; # ktCO2-eq./GW
+let lifetime['WIND'] := 20 ; # y
+let c_p['WIND'] := 1 ; # -
+let trl['WIND'] := 9 ; # -
+let fmin_perc['WIND'] := 0 ; # 
+let fmax_perc['WIND'] := 1 ; # 
+let f_min['WIND'] := 0 ; # 
+let f_max['WIND'] := 20 ; # 
+let c_p_t['WIND',1] := 0.325 ; # 
+let c_p_t['WIND',2] := 0.279 ; # 
+let c_p_t['WIND',3] := 0.282 ; # 
+let c_p_t['WIND',4] := 0.182 ; # 
+let c_p_t['WIND',5] := 0.176 ; # 
+let c_p_t['WIND',6] := 0.14 ; # 
+let c_p_t['WIND',7] := 0.149 ; # 
+let c_p_t['WIND',8] := 0.135 ; # 
+let c_p_t['WIND',9] := 0.162 ; # 
+let c_p_t['WIND',10] := 0.279 ; # 
+let c_p_t['WIND',11] := 0.313 ; # 
+let c_p_t['WIND',12] := 0.339 ; # 
+
+let layers_in_out['WOOD_METHANOL','ELECTRICITY_MV'] := 0 ; # 
+let layers_in_out['WOOD_METHANOL','WOOD'] := -2.08333 ; # GW
+let layers_in_out['WOOD_METHANOL','METHANOL'] := 1 ; # GW
+let layers_in_out['WOOD_METHANOL','CO2_A'] := 0.56045 ; # kt/h
+let ref_size['WOOD_METHANOL'] := 0.001 ; # 
+let c_inv['WOOD_METHANOL'] := 2500 ; # MCHF/GW
+let c_maint['WOOD_METHANOL'] := 125 ; # MCHF/GW
+let gwp_constr['WOOD_METHANOL'] := 0 ; # 
+let lifetime['WOOD_METHANOL'] := 15 ; # 
+let c_p['WOOD_METHANOL'] := 0.86 ; # 
+let trl['WOOD_METHANOL'] := 6 ; # 
+let fmin_perc['WOOD_METHANOL'] := 0 ; # 
+let fmax_perc['WOOD_METHANOL'] := 1 ; # 
+let f_min['WOOD_METHANOL'] := 0 ; # 
+let f_max['WOOD_METHANOL'] := 20 ; # 
+
+let layers_in_out['NG_REFORMING','NG_MP'] := -1.3646 ; # NA
+let layers_in_out['NG_REFORMING','CO2_A'] := 0.2701908 ; # NA
+let layers_in_out['NG_REFORMING','H2_MP'] := 1 ; # NA
+let ref_size['NG_REFORMING'] := 1e-04 ; # NA
+let c_inv['NG_REFORMING'] := 727.50 ; # NA
+let c_maint['NG_REFORMING'] := 68.81 ; # NA
+let gwp_constr['NG_REFORMING'] := 0 ; # NA
+let lifetime['NG_REFORMING'] := 25 ; # NA
+let c_p['NG_REFORMING'] := 0.86 ; # NA
+let trl['NG_REFORMING'] := 9 ; # NA
+let fmin_perc['NG_REFORMING'] := 0 ; # 
+let fmax_perc['NG_REFORMING'] := 1 ; # 
+let f_min['NG_REFORMING'] := 0 ; # 
+let f_max['NG_REFORMING'] := 20 ; # 
+let out_max['NG_REFORMING']:=50000;
+
+
+
+let c_inv['BATTERY'] := 200 ; #  200 MCHF/GW
+let lifetime['BATTERY'] := 25 ;
+
+
+
+
+let reno_min:=0;
+let share_heat_dhn_max := 0.38 ;
+
+
+
+# Tranformers
+
+let layers_in_out['TRAFO_LM','ELECTRICITY_LV'] := -1.0449 ; # NA
+let layers_in_out['TRAFO_LM','ELECTRICITY_MV'] := 1 ; # NA
+let ref_size['TRAFO_LM'] := 75e-6 ; # NA
+let c_inv['TRAFO_LM'] := 54.6 ; # NA
+let c_maint['TRAFO_LM'] := 0.01275 ; # NA
+let gwp_constr['TRAFO_LM'] := 3.78 ; # NA
+let lifetime['TRAFO_LM'] := 75 ; # NA
+let c_p['TRAFO_LM'] := 1 ; # NA
+let trl['TRAFO_LM'] := 9 ; # NA
+
+
+let layers_in_out['TRAFO_MH','ELECTRICITY_MV'] := -1.0272 ; # NA
+let layers_in_out['TRAFO_MH','ELECTRICITY_HV'] := 1 ; # NA
+let ref_size['TRAFO_MH'] := 375e-6 ; # NA
+let c_inv['TRAFO_MH'] := 19.8 ; # NA
+let c_maint['TRAFO_MH'] := 0.0025 ; # NA
+let gwp_constr['TRAFO_MH'] := 3.78 ; # NA
+let lifetime['TRAFO_MH'] := 70 ; # NA
+let c_p['TRAFO_MH'] := 1 ; # NA
+let trl['TRAFO_MH'] := 9 ; # NA
+
+let layers_in_out['TRAFO_HE','ELECTRICITY_HV'] := -1.0183 ; # NA
+let layers_in_out['TRAFO_HE','ELECTRICITY_EHV'] := 1 ; # NA
+let ref_size['TRAFO_HE'] := 1000e-6 ; # NA
+let c_inv['TRAFO_HE'] := 12.3 ; # NA
+let c_maint['TRAFO_HE'] := 0.001 ; # NA
+let gwp_constr['TRAFO_HE'] := 3.78 ; # NA
+let lifetime['TRAFO_HE'] := 65 ; # NA
+let c_p['TRAFO_HE'] := 1 ; # NA
+let trl['TRAFO_HE'] := 9 ; # NA
+
+let layers_in_out['TRAFO_EH','ELECTRICITY_EHV'] := -1.0183 ; # NA
+let layers_in_out['TRAFO_EH','ELECTRICITY_HV'] := 1 ; # NA
+let ref_size['TRAFO_EH'] := 1000e-6 ; # NA
+let c_inv['TRAFO_EH'] := 12.3 ; # NA
+let c_maint['TRAFO_EH'] := 0.001 ; # NA
+let gwp_constr['TRAFO_EH'] := 3.78 ; # NA
+let lifetime['TRAFO_EH'] := 65 ; # NA
+let c_p['TRAFO_EH'] := 1 ; # NA
+let trl['TRAFO_EH'] := 9 ; # NA
+
+let layers_in_out['TRAFO_HM','ELECTRICITY_HV'] := -1.0272 ; # NA
+let layers_in_out['TRAFO_HM','ELECTRICITY_MV'] := 1 ; # NA
+let ref_size['TRAFO_HM'] := 375e-6 ; # NA
+let c_inv['TRAFO_HM'] := 19.8 ; # NA
+let c_maint['TRAFO_HM'] := 0.0025 ; # NA
+let gwp_constr['TRAFO_HM'] := 3.78 ; # NA
+let lifetime['TRAFO_HM'] := 70 ; # NA
+let c_p['TRAFO_HM'] := 1 ; # NA
+let trl['TRAFO_HM'] := 9 ; # NA
+
+let layers_in_out['TRAFO_ML','ELECTRICITY_MV'] := -1.0449 ; # NA
+let layers_in_out['TRAFO_ML','ELECTRICITY_LV'] := 1 ; # NA
+let ref_size['TRAFO_ML'] := 75e-6 ; # NA
+let c_inv['TRAFO_ML'] := 0.546;#54.6 ; # NA
+let c_maint['TRAFO_ML'] := 0.01275 ; # NA
+let gwp_constr['TRAFO_ML'] := 3.78 ; # NA
+let lifetime['TRAFO_ML'] := 75 ; # NA
+let c_p['TRAFO_ML'] := 1 ; # NA
+let trl['TRAFO_ML'] := 9 ; # NA
+
+
+

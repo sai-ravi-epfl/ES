@@ -1,0 +1,53 @@
+# Cost estimated based on online datacentre cost calculator tool :https://www.se.com/ww/en/work/solutions/system/s1/data-center-and-network-systems/trade-off-tools/data-center-capital-cost-calculator/
+
+let layers_in_out['CLOUD_COMPUTING_DC','ELECTRICITY_LV'] := -1 ; # NA 
+let layers_in_out['CLOUD_COMPUTING_DC','HEAT_LOW_T_DHN'] := 0.95 ; # % 
+let layers_in_out['CLOUD_COMPUTING_DC','CLOUD_COMPUTING'] := 1 ; # NA
+let ref_size['CLOUD_COMPUTING_DC'] := 0.001 ; # NA
+let c_inv['CLOUD_COMPUTING_DC'] := 8340 ; # MCHF/GW – 
+let c_maint['CLOUD_COMPUTING_DC'] := 0.04 ; # % of CAPEX/year – 
+let gwp_constr['CLOUD_COMPUTING_DC'] := 750 ; # kt-CO2/GW – 
+let lifetime['CLOUD_COMPUTING_DC'] := 4 ; # NA
+let c_p['CLOUD_COMPUTING_DC'] := 1 ; # NA
+let trl['CLOUD_COMPUTING_DC'] := 9 ; # NA
+let fmin_perc['CLOUD_COMPUTING_DC'] := 0 ; # 
+let fmax_perc['CLOUD_COMPUTING_DC'] := 1 ; # 
+let f_min['CLOUD_COMPUTING_DC'] := 0 ; # 
+let f_max['CLOUD_COMPUTING_DC'] := 1000000; #
+
+
+let layers_in_out['AI_DC','ELECTRICITY_LV'] := -1 ; # NA
+let layers_in_out['AI_DC','HEAT_LOW_T_DHN'] := 0.90 ; # % recoverable heat – Caspart et al. 2022
+let layers_in_out['AI_DC','AI'] := 1 ; # NA
+let ref_size['AI_DC'] := 0.001 ; # NA
+let c_inv['AI_DC'] := 14450 ; # MCHF/GW – 
+let c_maint['AI_DC'] := 0.05 ; # % of CAPEX/year – 
+let gwp_constr['AI_DC'] := 1200 ; # kt-CO2/GW – includes embodied emissions from accelerators and infra
+let lifetime['AI_DC'] := 4 ; # NA
+let c_p['AI_DC'] := 1 ; # NA
+let trl['AI_DC'] := 9 ; # NA
+let fmin_perc['AI_DC'] := 0 ; # 
+let fmax_perc['AI_DC'] := 1 ; # 
+let f_min['AI_DC'] := 0 ; # 
+let f_max['AI_DC'] := 10000000000 ; # 
+
+
+let layers_in_out['ENTERPRISE_DC','ELECTRICITY_LV'] := -1 ; # NA
+let layers_in_out['ENTERPRISE_DC','HEAT_LOW_T_DHN'] := 0.85 ; # % recoverable heat – lower efficiency (IEA 2022)
+let layers_in_out['ENTERPRISE_DC','ENTERPRISE'] := 1 ; # NA
+
+let ref_size['ENTERPRISE_DC'] := 0.001 ; # NA
+let c_inv['ENTERPRISE_DC'] := 6700 ; # MCHF/GW – 
+let c_maint['ENTERPRISE_DC'] := 0.03 ; # 
+let gwp_constr['ENTERPRISE_DC'] := 500 ; # kt-CO2/GW – fewer high-density materials
+let lifetime['ENTERPRISE_DC'] := 4 ; # NA
+let c_p['ENTERPRISE_DC'] := 1 ; # NA
+let trl['ENTERPRISE_DC'] := 9 ; # NA
+let fmin_perc['ENTERPRISE_DC'] := 0 ; # 
+let fmax_perc['ENTERPRISE_DC'] := 1 ; #
+
+let f_min['ENTERPRISE_DC'] := 0 ; # 
+let f_max['ENTERPRISE_DC'] := 1000000000 ; # 
+
+
+
